@@ -17,7 +17,7 @@
 | FAQ | BM25 分数直接卡 0.85 | BM25L + sigmoid 有界归一化，阈值 0.72（原始分无上界，直接卡阈值不成立） |
 | 版本 | 无 | 检索期硬过滤作废/未生效标准；引用期再校验一次版本 |
 | 拒答 | 无 | 精排分低于 0.35 或无召回即拒答，并写补录待办 |
-| 评估 | 无 | 领域五指标（确定性）+ RAGAS 四指标（可选） |
+| 评估 | 无 | 领域五指标（确定性）+ RAGAS 四指标（已跑 58 条） |
 
 ## 2. 分层架构
 
@@ -157,7 +157,7 @@ python rag_qa/main.py ask "手车柜检修通道留多少" --json
 ```powershell
 python evaluation/build_eval_set.py          # FAQ 问法 + 条文定位 + 负样本
 python evaluation/run_eval.py                # 领域五指标
-python evaluation/run_eval.py --ragas        # 追加 RAGAS（需有效裁判 LLM）
+python evaluation/run_eval.py --ragas        # 追加 RAGAS（裁判 deepseek-v4.1-flash，嵌入复用本地 BGE-M3）
 ```
 
 领域指标定义：
@@ -180,7 +180,16 @@ python evaluation/run_eval.py --ragas        # 追加 RAGAS（需有效裁判 LL
 | 单位合规率 | 1.0 | 规则检查无裸数字 |
 | 拒答正确率 | 1.0 | 负样本 30 条全部拒答，正样本正常作答 |
 
-> 这组数字衡量的是“链路是否按规则工作”（评测条文样本由同一份语料生成），**不是**真实规范全文上的泛化准确率；RAGAS 四指标未纳入本次默认评测（需额外裁判 LLM 调用与配额），可选执行 `python evaluation/run_eval.py --ragas` 补齐。
+> 这组数字衡量的是“链路是否按规则工作”（评测条文样本由同一份语料生成），**不是**真实规范全文上的泛化准确率。RAGAS 在同一批数据上跑 58 条“有召回上下文的条文样本”（FAQ 与拒答样本不参与）：
+
+| RAGAS 指标 | 数值 | 说明 |
+| --- | --- | --- |
+| 忠实度 Faithfulness | 0.5439 | 答案中可被检索条文直接支持的比例 |
+| 答案相关性 Answer Relevancy | 0.6574 | 答案对问题的回应程度 |
+| 上下文精确率 Context Precision | 1.0000 | 命中条文排在前面、无噪声上下文 |
+| 上下文召回率 Context Recall | 1.0000 | 参考要点均被召回上下文覆盖 |
+
+> 忠实度约 0.54 的主要原因：答案会附带“规范库未覆盖/取值由设计人核定”等边界说明，这些句子不在条文原文中，会被判为不完全支持。该指标适合做版本间横向回归，不宜当作绝对准确率。
 
 ## 8. 已知边界
 

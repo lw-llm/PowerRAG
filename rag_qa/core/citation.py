@@ -101,6 +101,9 @@ def check_units(text):
             # 功率因数是无量纲量(超前/滞后0.95), 不能按"电压"去要求单位
             if '功率因数' in sentence:
                 continue
+            # "距离保护"是保护类型, 不是物理距离, 不能按距离去要求 mm/m
+            if keyword == '距离' and '距离保护' in sentence:
+                continue
             # 只查关键词之后的数值, 避免把型号(KYN61-40.5)里的数字当成答案数值
             segment = sentence[sentence.find(keyword):]
             segment = STD_NO_PATTERN.sub('', segment)
@@ -116,6 +119,9 @@ def check_units(text):
             match = numbers[0]
             tail = segment[match.end(): match.end() + 6].lower()
             if any(unit in tail for unit in units):
+                continue
+            # 单位写在数值前(如"最小通道宽度(mm): 800"), 视为该数值已带单位
+            if any(unit in segment[:match.start()].lower() for unit in units):
                 continue
             # 比值/连乘表达式(如 110±8×1.25%/37kV)不算裸数值
             if re.match(r'\s*(±|×|\*|/|－|-)', tail):

@@ -87,6 +87,10 @@ class Config:
         # qwen4-max 等混合思考模型默认先思考; 法规问答关闭可明显降延迟
         self.LLM_ENABLE_THINKING = self.config.getboolean('llm', 'enable_thinking', fallback=False)
         self.LLM_MAX_TOKENS = self.config.getint('llm', 'max_tokens', fallback=1024)
+        # RAGAS 裁判模型调用次数远多于生成, 默认用更便宜/更快的模型
+        self.RAGAS_JUDGE_MODEL = os.getenv(
+            'RAGAS_JUDGE_MODEL',
+            self.config.get('llm', 'ragas_judge_model', fallback=self.LLM_MODEL))
 
         # 8. 检索参数
         self.RETRIEVAL_K = self.config.getint('retrieval', 'retrieval_k', fallback=8)
