@@ -1,0 +1,5300 @@
+{
+  "domain_metrics": {
+    "样本数": 151,
+    "条文引用准确率": 1.0,
+    "强条召回率": 1.0,
+    "版本正确率": 1.0,
+    "单位合规率": 1.0,
+    "拒答正确率": 1.0,
+    "负样本拒答率": 1.0,
+    "正样本作答率": 1.0,
+    "拒答样本数": 30,
+    "引用样本数": 99,
+    "强条样本数": 8,
+    "平均耗时(s)": 0.103
+  },
+  "ragas": null,
+  "details": [
+    {
+      "item": {
+        "question": "35kV侧要不要设母线电压互感器",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "1.1",
+        "reference": "应装设。35kV及110kV母线应装设母线电压互感器，用于测量、保护及同期。依据：院标《变电站二次与布置标准做法》第1.1条（2026.11）。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应装设。35kV及110kV母线应装设母线电压互感器，用于测量、保护及同期。依据：院标《变电站二次与布置标准做法》第1.1条（2026.11）。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "1.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "standard",
+            "source": "FAQ: 35kV侧要不要设母线电压互感器",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第1.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.8807333479152202,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "110kV母线需要装电压互感器吗",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "1.1",
+        "reference": "需要。35kV及110kV母线应装设母线电压互感器，用于测量、保护及同期。依据：院标《变电站二次与布置标准做法》第1.1条（2026.11）。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "需要。35kV及110kV母线应装设母线电压互感器，用于测量、保护及同期。依据：院标《变电站二次与布置标准做法》第1.1条（2026.11）。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "1.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "standard",
+            "source": "FAQ: 110kV母线需要装电压互感器吗",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第1.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9180227540876972,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "母线电压互感器二次回路接地怎么处理",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "1.3",
+        "reference": "二次回路应有一点接地，接地点宜设在端子箱处。依据：院标《变电站二次与布置标准做法》第1.3条（2026.11）。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "二次回路应有一点接地，接地点宜设在端子箱处。依据：院标《变电站二次与布置标准做法》第1.3条（2026.11）。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "1.3",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "standard",
+            "source": "FAQ: 母线电压互感器二次回路接地怎么处理",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第1.3条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9143524777601117,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "母线PT检修时怎么与母线断开",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "1.4",
+        "reference": "应能通过隔离开关与母线可靠断开。依据：院标《变电站二次与布置标准做法》第1.4条（2026.11）。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应能通过隔离开关与母线可靠断开。依据：院标《变电站二次与布置标准做法》第1.4条（2026.11）。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "1.4",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "standard",
+            "source": "FAQ: 母线PT检修时怎么与母线断开",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第1.4条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9732497129665968,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "母线电压互感器二次侧要装什么保护",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "1.2",
+        "reference": "二次侧应装设自动空气开关。依据：院标《变电站二次与布置标准做法》第1.2条（2026.11）。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "二次侧应装设自动空气开关。依据：院标《变电站二次与布置标准做法》第1.2条（2026.11）。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "1.2",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "standard",
+            "source": "FAQ: 母线电压互感器二次侧要装什么保护",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第1.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.8732787781928026,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "手车柜柜后检修通道留多少",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "2.2",
+        "reference": "柜后检修通道净宽不应小于1000mm；柜后为实体墙时可适当减小，但不应小于800mm。依据：KYN61-40.5开关柜样本第2.2条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "柜后检修通道净宽不应小于1000mm；柜后为实体墙时可适当减小，但不应小于800mm。依据：KYN61-40.5开关柜样本第2.2条。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "2.2",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "manual",
+            "source": "FAQ: 手车柜柜后检修通道留多少",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第2.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9500509433755087,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "手车柜柜前操作通道宽度",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "2.1",
+        "reference": "单列布置时柜前操作通道净宽不应小于2000mm。依据：KYN61-40.5开关柜样本第2.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "单列布置时柜前操作通道净宽不应小于2000mm。依据：KYN61-40.5开关柜样本第2.1条。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "2.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "manual",
+            "source": "FAQ: 手车柜柜前操作通道宽度",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第2.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9433070253480085,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "开关柜基础槽钢直线度要求",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "2.4",
+        "reference": "基础槽钢的直线度偏差不应大于1mm/m。依据：KYN61-40.5开关柜样本第2.4条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "基础槽钢的直线度偏差不应大于1mm/m。依据：KYN61-40.5开关柜样本第2.4条。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "2.4",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "manual",
+            "source": "FAQ: 开关柜基础槽钢直线度要求",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第2.4条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.902864021804991,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "35kV开关柜额定短路开断电流是多少",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "1.2",
+        "reference": "KYN61-40.5型样本给出的额定短路开断电流为25kA。依据：开关柜样本表1.2（示例参数，选型以厂家型式试验报告为准）。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "KYN61-40.5型样本给出的额定短路开断电流为25kA。依据：开关柜样本表1.2（示例参数，选型以厂家型式试验报告为准）。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "1.2",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "manual",
+            "source": "FAQ: 35kV开关柜额定短路开断电流是多少",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第1.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9167352249845266,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "开关柜防护等级是多少",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "1.2",
+        "reference": "样本给出的防护等级为IP4X。依据：KYN61-40.5开关柜样本表1.2。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "样本给出的防护等级为IP4X。依据：KYN61-40.5开关柜样本表1.2。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "1.2",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "manual",
+            "source": "FAQ: 开关柜防护等级是多少",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第1.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.7622007003882966,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "开关柜海拔超过1000米怎么办",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "3.3",
+        "reference": "安装地点海拔超过1000m时，应按海拔修正系数降容使用。依据：KYN61-40.5开关柜样本第3.3条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "安装地点海拔超过1000m时，应按海拔修正系数降容使用。依据：KYN61-40.5开关柜样本第3.3条。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "3.3",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "manual",
+            "source": "FAQ: 开关柜海拔超过1000米怎么办",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第3.3条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9710971570554907,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "手车抽出后检修场地有什么要求",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "2.3",
+        "reference": "检修场地应满足手车转运和试验的要求。依据：KYN61-40.5开关柜样本第2.3条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "检修场地应满足手车转运和试验的要求。依据：KYN61-40.5开关柜样本第2.3条。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "2.3",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "manual",
+            "source": "FAQ: 手车抽出后检修场地有什么要求",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第2.3条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.979106382337785,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "开关柜二次回路绝缘电阻要求",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "4.2",
+        "reference": "二次回路对地绝缘电阻不应小于1MΩ。依据：KYN61-40.5开关柜样本第4.2条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "二次回路对地绝缘电阻不应小于1MΩ。依据：KYN61-40.5开关柜样本第4.2条。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "4.2",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "manual",
+            "source": "FAQ: 开关柜二次回路绝缘电阻要求",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第4.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9361191367579486,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "电缆桥架层间距离",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "3.1",
+        "reference": "电缆桥架水平敷设时，层间距离不应小于200mm。依据：院标《变电站二次与布置标准做法》第3.1条（2026.11）。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "电缆桥架水平敷设时，层间距离不应小于200mm。依据：院标《变电站二次与布置标准做法》第3.1条（2026.11）。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "3.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "standard",
+            "source": "FAQ: 电缆桥架层间距离",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第3.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.8012715144720602,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "电缆桥架过变形缝怎么处理",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "3.2",
+        "reference": "桥架跨越建筑物变形缝时应设置伸缩节。依据：院标《变电站二次与布置标准做法》第3.2条（2026.11）。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "桥架跨越建筑物变形缝时应设置伸缩节。依据：院标《变电站二次与布置标准做法》第3.2条（2026.11）。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "3.2",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "standard",
+            "source": "FAQ: 电缆桥架过变形缝怎么处理",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第3.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.8796048878026984,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "电缆夹层要设几个安全出口",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "3.3",
+        "reference": "应设置不少于两个安全出口，出口间距不宜大于50m。依据：院标《变电站二次与布置标准做法》第3.3条（2026.11）。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应设置不少于两个安全出口，出口间距不宜大于50m。依据：院标《变电站二次与布置标准做法》第3.3条（2026.11）。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "3.3",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "standard",
+            "source": "FAQ: 电缆夹层要设几个安全出口",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第3.3条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9724785497419283,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "25平方铜芯电缆空气中载流量是多少",
+        "type": "faq",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "5.2.1",
+        "reference": "聚氯乙烯绝缘电缆、铜芯、空气中敷设，截面25mm²对应载流量95A。依据：GB 50054-2011 表5.2.1（演示数据，工程取值以现行标准原文并按敷设条件校正）。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "聚氯乙烯绝缘电缆、铜芯、空气中敷设，截面25mm²对应载流量95A。依据：GB 50054-2011 表5.2.1（演示数据，工程取值以现行标准原文并按敷设条件校正）。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "clause_no": "5.2.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 25平方铜芯电缆空气中载流量是多少",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50054-2011 第5.2.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9706794105057202,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "35平方铜芯穿管载流量",
+        "type": "faq",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "5.2.1",
+        "reference": "聚氯乙烯绝缘电缆、铜芯、穿管敷设，截面35mm²对应载流量98A。依据：GB 50054-2011 表5.2.1。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "聚氯乙烯绝缘电缆、铜芯、穿管敷设，截面35mm²对应载流量98A。依据：GB 50054-2011 表5.2.1。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "clause_no": "5.2.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 35平方铜芯穿管载流量",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50054-2011 第5.2.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.958485328712162,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "120平方铝芯空气中载流量",
+        "type": "faq",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "5.2.1",
+        "reference": "聚氯乙烯绝缘电缆、铝芯、空气中敷设，截面120mm²对应载流量188A。依据：GB 50054-2011 表5.2.1。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "聚氯乙烯绝缘电缆、铝芯、空气中敷设，截面120mm²对应载流量188A。依据：GB 50054-2011 表5.2.1。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "clause_no": "5.2.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 120平方铝芯空气中载流量",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50054-2011 第5.2.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.958485328712162,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "电缆载流量要考虑哪些校正",
+        "type": "faq",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "5.2.1",
+        "reference": "应按敷设方式、环境温度和并列根数进行校正。依据：GB 50054-2011 第5.2.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应按敷设方式、环境温度和并列根数进行校正。依据：GB 50054-2011 第5.2.1条。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "clause_no": "5.2.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 电缆载流量要考虑哪些校正",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50054-2011 第5.2.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9016946948658967,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "低压配电导体截面按什么选",
+        "type": "faq",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "3.1.4",
+        "reference": "应满足载流量、短路热稳定和电压损失的要求，并满足机械强度要求。依据：GB 50054-2011 第3.1.4条（强制性条文）。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应满足载流量、短路热稳定和电压损失的要求，并满足机械强度要求。依据：GB 50054-2011 第3.1.4条（强制性条文）。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "clause_no": "3.1.4",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 低压配电导体截面按什么选",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50054-2011 第3.1.4条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9500509433755087,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "短路保护电器装在哪里",
+        "type": "faq",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "3.1.10",
+        "reference": "应装设在每段线路的电源侧；当满足选择性要求时，可装设在线路的中间。依据：GB 50054-2011 第3.1.10条（强制性条文）。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应装设在每段线路的电源侧；当满足选择性要求时，可装设在线路的中间。依据：GB 50054-2011 第3.1.10条（强制性条文）。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "clause_no": "3.1.10",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 短路保护电器装在哪里",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50054-2011 第3.1.10条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9148254761947492,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "过负荷保护电器额定电流怎么定",
+        "type": "faq",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "3.1.12",
+        "reference": "应装设在回路首端，额定电流不应小于回路计算电流，且不应大于导体允许持续载流量。依据：GB 50054-2011 第3.1.12条（强制性条文）。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应装设在回路首端，额定电流不应小于回路计算电流，且不应大于导体允许持续载流量。依据：GB 50054-2011 第3.1.12条（强制性条文）。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "clause_no": "3.1.12",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 过负荷保护电器额定电流怎么定",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50054-2011 第3.1.12条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9541810202171204,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "隔离电器有什么要求",
+        "type": "faq",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "3.2.13",
+        "reference": "应能将所在回路与电源可靠断开，并应有明显的断开点或标志。依据：GB 50054-2011 第3.2.13条（强制性条文）。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50054-2011 第3.2.13条（现行, 2012-06-01 实施）｜spec/强制性条文\n【GB 50054-2011 第3.2.13条】隔离电器应能将所在回路与电源可靠断开，并应有明显的断开点或标志。\n\n[2] 院标_变电站二次与布置标准做法.txt 第1.4条｜standard\n【院标 变电站二次与布置标准做法 第1.4条】母线电压互感器检修时，应能通过隔离开关与母线可靠断开。\n\n[3] GB 50059-2011 第3.3.4条（现行, 2012-08-01 实施）｜spec\n【GB 50059-2011 第3.3.4条】35kV～110kV配电装置宜采用屋内或屋外布置，布置方式应满足检修、试验和带电作业的安全距离要求。\n\n[4] GB 50059-2011 第5.2.2条（现行, 2012-08-01 实施）｜spec\n【GB 50059-2011 第5.2.2条】电缆夹层应设置独立的防火分区，并应设置火灾自动报警装置。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "std_name": "",
+            "clause_no": "3.2.13",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50054-2011_低压配电设计规范.txt",
+            "is_mandatory": true,
+            "std_status": "current",
+            "effective_date": "2012-06-01",
+            "citation": "GB 50054-2011 第3.2.13条（现行, 2012-06-01 实施）"
+          },
+          {
+            "std_no": "",
+            "std_name": "",
+            "clause_no": "1.4",
+            "doc_title": "",
+            "doc_type": "standard",
+            "source": "院标_变电站二次与布置标准做法.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "院标_变电站二次与布置标准做法.txt 第1.4条"
+          },
+          {
+            "std_no": "GB 50059-2011",
+            "std_name": "",
+            "clause_no": "3.3.4",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50059-2011_35kV～110kV变电站设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-08-01",
+            "citation": "GB 50059-2011 第3.3.4条（现行, 2012-08-01 实施）"
+          },
+          {
+            "std_no": "GB 50059-2011",
+            "std_name": "",
+            "clause_no": "5.2.2",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50059-2011_35kV～110kV变电站设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-08-01",
+            "citation": "GB 50059-2011 第5.2.2条（现行, 2012-08-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9975835084915161,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 9.725
+      }
+    },
+    {
+      "item": {
+        "question": "配电线路敷设要避开哪些场所",
+        "type": "faq",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "4.2.6",
+        "reference": "应避开热源、腐蚀性介质和易受机械损伤的场所。依据：GB 50054-2011 第4.2.6条（强制性条文）。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应避开热源、腐蚀性介质和易受机械损伤的场所。依据：GB 50054-2011 第4.2.6条（强制性条文）。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "clause_no": "4.2.6",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 配电线路敷设要避开哪些场所",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50054-2011 第4.2.6条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9590693559240114,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.002
+      }
+    },
+    {
+      "item": {
+        "question": "线路穿越防火分区怎么办",
+        "type": "faq",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "4.2.6",
+        "reference": "应采取防火封堵措施。依据：GB 50054-2011 第4.2.6条（强制性条文）。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应采取防火封堵措施。依据：GB 50054-2011 第4.2.6条（强制性条文）。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "clause_no": "4.2.6",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 线路穿越防火分区怎么办",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50054-2011 第4.2.6条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9221193281745236,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "接地故障保护动作特性怎么校验",
+        "type": "faq",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "7.4.1",
+        "reference": "采用自动切断电源的间接接触防护时，应校验接地故障保护电器的动作特性。依据：GB 50054-2011 第7.4.1条（强制性条文）。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "采用自动切断电源的间接接触防护时，应校验接地故障保护电器的动作特性。依据：GB 50054-2011 第7.4.1条（强制性条文）。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "clause_no": "7.4.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 接地故障保护动作特性怎么校验",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50054-2011 第7.4.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.966985270502733,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "变电站站址选择要避开什么",
+        "type": "faq",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "3.1.3",
+        "reference": "应符合城乡规划，并应避开地质灾害易发区、洪涝威胁区和严重污染源。依据：GB 50059-2011 第3.1.3条（强制性条文）。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应符合城乡规划，并应避开地质灾害易发区、洪涝威胁区和严重污染源。依据：GB 50059-2011 第3.1.3条（强制性条文）。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "clause_no": "3.1.3",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 变电站站址选择要避开什么",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50059-2011 第3.1.3条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.8694605768303544,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "主变台数和容量怎么确定",
+        "type": "faq",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "3.2.2",
+        "reference": "应根据负荷性质、供电可靠性要求和经济运行确定。依据：GB 50059-2011 第3.2.2条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应根据负荷性质、供电可靠性要求和经济运行确定。依据：GB 50059-2011 第3.2.2条。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "clause_no": "3.2.2",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 主变台数和容量怎么确定",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50059-2011 第3.2.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.8712855031398743,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.002
+      }
+    },
+    {
+      "item": {
+        "question": "35kV配电装置布置有什么要求",
+        "type": "faq",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "3.3.4",
+        "reference": "宜采用屋内或屋外布置，布置方式应满足检修、试验和带电作业的安全距离要求。依据：GB 50059-2011 第3.3.4条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "宜采用屋内或屋外布置，布置方式应满足检修、试验和带电作业的安全距离要求。依据：GB 50059-2011 第3.3.4条。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "clause_no": "3.3.4",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 35kV配电装置布置有什么要求",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50059-2011 第3.3.4条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.7496207851613452,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "电气主接线按什么确定",
+        "type": "faq",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "4.1.1",
+        "reference": "应根据变电站电压等级、出线回路数、设备特点及运行要求确定。依据：GB 50059-2011 第4.1.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应根据变电站电压等级、出线回路数、设备特点及运行要求确定。依据：GB 50059-2011 第4.1.1条。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "clause_no": "4.1.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 电气主接线按什么确定",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50059-2011 第4.1.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.931199806175347,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "35kV母线接线方式怎么选",
+        "type": "faq",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "4.1.5",
+        "reference": "宜采用单母线或单母线分段接线，重要变电站可采用双母线接线。依据：GB 50059-2011 第4.1.5条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "宜采用单母线或单母线分段接线，重要变电站可采用双母线接线。依据：GB 50059-2011 第4.1.5条。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "clause_no": "4.1.5",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 35kV母线接线方式怎么选",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50059-2011 第4.1.5条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.8987854660828433,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "站用电源有什么要求",
+        "type": "faq",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "4.3.2",
+        "reference": "应满足全站停电时的通信、监控和事故照明用电要求。依据：GB 50059-2011 第4.3.2条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应满足全站停电时的通信、监控和事故照明用电要求。依据：GB 50059-2011 第4.3.2条。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "clause_no": "4.3.2",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 站用电源有什么要求",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50059-2011 第4.3.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.8312047039372275,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "屋内配电装置通道宽度怎么定",
+        "type": "faq",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "5.1.4",
+        "reference": "应根据设备外形尺寸、运行维护和检修要求确定。依据：GB 50059-2011 第5.1.4条；柜后检修通道示例值800mm、柜前操作通道1500mm。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应根据设备外形尺寸、运行维护和检修要求确定。依据：GB 50059-2011 第5.1.4条；柜后检修通道示例值800mm、柜前操作通道1500mm。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "clause_no": "5.1.4",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 屋内配电装置通道宽度怎么定",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50059-2011 第5.1.4条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9357141830318044,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "电缆夹层防火有什么要求",
+        "type": "faq",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "5.2.2",
+        "reference": "应设置独立的防火分区，并应设置火灾自动报警装置。依据：GB 50059-2011 第5.2.2条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应设置独立的防火分区，并应设置火灾自动报警装置。依据：GB 50059-2011 第5.2.2条。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "clause_no": "5.2.2",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 电缆夹层防火有什么要求",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50059-2011 第5.2.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.7598313601535931,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "变电站接地装置要满足什么",
+        "type": "faq",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "6.1.1",
+        "reference": "应满足接触电位差和跨步电位差的要求。依据：GB 50059-2011 第6.1.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应满足接触电位差和跨步电位差的要求。依据：GB 50059-2011 第6.1.1条。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "clause_no": "6.1.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 变电站接地装置要满足什么",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50059-2011 第6.1.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.8012715144720602,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "接地网接地电阻怎么确定",
+        "type": "faq",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "6.1.3",
+        "reference": "应按入地故障电流和允许电位差计算确定。依据：GB 50059-2011 第6.1.3条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应按入地故障电流和允许电位差计算确定。依据：GB 50059-2011 第6.1.3条。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "clause_no": "6.1.3",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 接地网接地电阻怎么确定",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB 50059-2011 第6.1.3条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.7622007003882966,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "110kV线路应配哪些保护",
+        "type": "faq",
+        "expected_std": "GB/T 14285-2023",
+        "expected_clause": "4.2.2",
+        "reference": "应配置相间距离保护和接地距离保护，并宜配置零序电流保护。依据：GB/T 14285-2023 第4.2.2条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应配置相间距离保护和接地距离保护，并宜配置零序电流保护。依据：GB/T 14285-2023 第4.2.2条。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "clause_no": "4.2.2",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 110kV线路应配哪些保护",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 14285-2023 第4.2.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.8429415303047619,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "110kV母线保护有什么要求",
+        "type": "faq",
+        "expected_std": "GB/T 14285-2023",
+        "expected_clause": "4.3.1",
+        "reference": "应配置母线保护，且应能正确识别区内外故障。依据：GB/T 14285-2023 第4.3.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 14285-2023 第4.3.1条（现行, 2024-03-01 实施）｜spec\n【GB/T 14285-2023 第4.3.1条】110kV母线应配置母线保护，母线保护应能正确识别区内外故障。\n\n[2] GB/T 14285-2023 第4.2.2条（现行, 2024-03-01 实施）｜spec\n【GB/T 14285-2023 第4.2.2条】110kV线路应配置相间距离保护和接地距离保护，并宜配置零序电流保护。\n\n[3] GB 50059-2011 第4.2.3条（现行, 2012-08-01 实施）｜spec\n【GB 50059-2011 第4.2.3条】35kV～110kV母线应装设电压互感器，用于测量、保护及同期。\n\n[4] 院标_变电站二次与布置标准做法.txt 第1.1条｜standard\n【院标 变电站二次与布置标准做法 第1.1条】35kV及110kV母线应装设母线电压互感器，用于测量、保护及同期。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "std_name": "",
+            "clause_no": "4.3.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_14285-2023_继电保护和安全自动装置技术规程.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-01",
+            "citation": "GB/T 14285-2023 第4.3.1条（现行, 2024-03-01 实施）"
+          },
+          {
+            "std_no": "GB/T 14285-2023",
+            "std_name": "",
+            "clause_no": "4.2.2",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_14285-2023_继电保护和安全自动装置技术规程.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-01",
+            "citation": "GB/T 14285-2023 第4.2.2条（现行, 2024-03-01 实施）"
+          },
+          {
+            "std_no": "GB 50059-2011",
+            "std_name": "",
+            "clause_no": "4.2.3",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50059-2011_35kV～110kV变电站设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-08-01",
+            "citation": "GB 50059-2011 第4.2.3条（现行, 2012-08-01 实施）"
+          },
+          {
+            "std_no": "",
+            "std_name": "",
+            "clause_no": "1.1",
+            "doc_title": "",
+            "doc_type": "standard",
+            "source": "院标_变电站二次与布置标准做法.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "院标_变电站二次与布置标准做法.txt 第1.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9973583817481995,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.369
+      }
+    },
+    {
+      "item": {
+        "question": "35kV线路保护怎么配",
+        "type": "faq",
+        "expected_std": "GB/T 14285-2023",
+        "expected_clause": "5.1.1",
+        "reference": "宜采用电流保护，必要时可配置距离保护。依据：GB/T 14285-2023 第5.1.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "宜采用电流保护，必要时可配置距离保护。依据：GB/T 14285-2023 第5.1.1条。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "clause_no": "5.1.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 35kV线路保护怎么配",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 14285-2023 第5.1.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.7403489161878429,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "变压器应配哪些保护",
+        "type": "faq",
+        "expected_std": "GB/T 14285-2023",
+        "expected_clause": "5.2.3",
+        "reference": "应配置差动保护、瓦斯保护和过流保护。依据：GB/T 14285-2023 第5.2.3条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应配置差动保护、瓦斯保护和过流保护。依据：GB/T 14285-2023 第5.2.3条。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "clause_no": "5.2.3",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 变压器应配哪些保护",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 14285-2023 第5.2.3条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.8115510055161173,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "备自投有什么要求",
+        "type": "faq",
+        "expected_std": "GB/T 14285-2023",
+        "expected_clause": "6.1.2",
+        "reference": "应保证在工作电源断开后延时投入，且只动作一次。依据：GB/T 14285-2023 第6.1.2条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 14285-2023 第6.1.2条（现行, 2024-03-01 实施）｜spec\n【GB/T 14285-2023 第6.1.2条】备用电源自动投入装置应保证在工作电源断开后延时投入，且只动作一次。\n\n[2] GB/T 51048-2025 第5.1.1条（现行, 2026-04-01 实施）｜spec\n【GB/T 51048-2025 第5.1.1条】电池舱宜采用预制舱式布置，舱内应设置可燃气体探测和排风设施。\n\n[3] GB/T 51048-2025 第5.2.1条（现行, 2026-04-01 实施）｜spec\n【GB/T 51048-2025 第5.2.1条】储能电站应设置消防给水系统，消防用水量应按最大单舱火灾确定。\n\n[4] GB 50054-2011 第3.1.12条（现行, 2012-06-01 实施）｜spec/强制性条文\n【GB 50054-2011 第3.1.12条】过负荷保护电器应装设在回路首端，其额定电流不应小于回路计算电流，且不应大于导体允许持续载流量。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "std_name": "",
+            "clause_no": "6.1.2",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_14285-2023_继电保护和安全自动装置技术规程.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-01",
+            "citation": "GB/T 14285-2023 第6.1.2条（现行, 2024-03-01 实施）"
+          },
+          {
+            "std_no": "GB/T 51048-2025",
+            "std_name": "",
+            "clause_no": "5.1.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_51048-2025_电化学储能电站设计标准.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2026-04-01",
+            "citation": "GB/T 51048-2025 第5.1.1条（现行, 2026-04-01 实施）"
+          },
+          {
+            "std_no": "GB/T 51048-2025",
+            "std_name": "",
+            "clause_no": "5.2.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_51048-2025_电化学储能电站设计标准.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2026-04-01",
+            "citation": "GB/T 51048-2025 第5.2.1条（现行, 2026-04-01 实施）"
+          },
+          {
+            "std_no": "GB 50054-2011",
+            "std_name": "",
+            "clause_no": "3.1.12",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50054-2011_低压配电设计规范.txt",
+            "is_mandatory": true,
+            "std_status": "current",
+            "effective_date": "2012-06-01",
+            "citation": "GB 50054-2011 第3.1.12条（现行, 2012-06-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.8541544079780579,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.259
+      }
+    },
+    {
+      "item": {
+        "question": "保护整定值由谁确定",
+        "type": "faq",
+        "expected_std": "GB/T 14285-2023",
+        "expected_clause": "7.1.1",
+        "reference": "应由专业人员进行整定计算，并履行审批手续。依据：GB/T 14285-2023 第7.1.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应由专业人员进行整定计算，并履行审批手续。依据：GB/T 14285-2023 第7.1.1条。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "clause_no": "7.1.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 保护整定值由谁确定",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 14285-2023 第7.1.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9160184646699785,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "保护装置要不要录波",
+        "type": "faq",
+        "expected_std": "GB/T 14285-2023",
+        "expected_clause": "8.1.2",
+        "reference": "应具备故障录波和事件记录功能。依据：GB/T 14285-2023 第8.1.2条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应具备故障录波和事件记录功能。依据：GB/T 14285-2023 第8.1.2条。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "clause_no": "8.1.2",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 保护装置要不要录波",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 14285-2023 第8.1.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.7246186352341358,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "保护装置直流电源怎么供",
+        "type": "faq",
+        "expected_std": "GB/T 14285-2023",
+        "expected_clause": "8.2.1",
+        "reference": "应采用辐射式供电，并应设置独立的保护电源回路。依据：GB/T 14285-2023 第8.2.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应采用辐射式供电，并应设置独立的保护电源回路。依据：GB/T 14285-2023 第8.2.1条。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "clause_no": "8.2.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 保护装置直流电源怎么供",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 14285-2023 第8.2.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.8012715144720602,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "光伏并网点电压偏差允许多少",
+        "type": "faq",
+        "expected_std": "GB/T 19964-2024",
+        "expected_clause": "5.1.1",
+        "reference": "不应超过额定电压的±7%。依据：GB/T 19964-2024 第5.1.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "不应超过额定电压的±7%。依据：GB/T 19964-2024 第5.1.1条。",
+        "sources": [
+          {
+            "std_no": "GB/T 19964-2024",
+            "clause_no": "5.1.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 光伏并网点电压偏差允许多少",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 19964-2024 第5.1.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9127609504567753,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "光伏功率因数要求是多少",
+        "type": "faq",
+        "expected_std": "GB/T 19964-2024",
+        "expected_clause": "5.1.3",
+        "reference": "应在超前0.95至滞后0.95范围内可调，具备无功电压调节能力。依据：GB/T 19964-2024 第5.1.3条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 19964-2024 第5.1.3条（现行, 2024-03-15 实施）｜spec\n【GB/T 19964-2024 第5.1.3条】光伏发电站应具备无功电压调节能力，功率因数应在超前0.95至滞后0.95范围内可调。\n\n[2] GB/T 19964-2024 第5.2.2条（现行, 2024-03-15 实施）｜spec\n【GB/T 19964-2024 第5.2.2条】频率低于49.5Hz时，光伏发电站应按要求具备低频穿越能力。\n\n[3] GB/T 19964-2024 第6.1.1条（现行, 2024-03-15 实施）｜spec\n【GB/T 19964-2024 第6.1.1条】光伏发电站应具备低电压穿越能力，并网点电压跌落至20%额定电压时应保持并网。\n\n[4] GB/T 19964-2024 第6.2.1条（现行, 2024-03-15 实施）｜spec\n【GB/T 19964-2024 第6.2.1条】光伏发电站应配置有功功率控制系统，具备有功功率调节和一次调频能力。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 19964-2024",
+            "std_name": "",
+            "clause_no": "5.1.3",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_19964-2024_光伏发电站接入电力系统技术规定.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-15",
+            "citation": "GB/T 19964-2024 第5.1.3条（现行, 2024-03-15 实施）"
+          },
+          {
+            "std_no": "GB/T 19964-2024",
+            "std_name": "",
+            "clause_no": "5.2.2",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_19964-2024_光伏发电站接入电力系统技术规定.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-15",
+            "citation": "GB/T 19964-2024 第5.2.2条（现行, 2024-03-15 实施）"
+          },
+          {
+            "std_no": "GB/T 19964-2024",
+            "std_name": "",
+            "clause_no": "6.1.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_19964-2024_光伏发电站接入电力系统技术规定.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-15",
+            "citation": "GB/T 19964-2024 第6.1.1条（现行, 2024-03-15 实施）"
+          },
+          {
+            "std_no": "GB/T 19964-2024",
+            "std_name": "",
+            "clause_no": "6.2.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_19964-2024_光伏发电站接入电力系统技术规定.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-15",
+            "citation": "GB/T 19964-2024 第6.2.1条（现行, 2024-03-15 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9860040545463562,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.24
+      }
+    },
+    {
+      "item": {
+        "question": "光伏并网点频率运行范围",
+        "type": "faq",
+        "expected_std": "GB/T 19964-2024",
+        "expected_clause": "5.2.1",
+        "reference": "49.5Hz～50.2Hz范围内应能正常运行。依据：GB/T 19964-2024 第5.2.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "49.5Hz～50.2Hz范围内应能正常运行。依据：GB/T 19964-2024 第5.2.1条。",
+        "sources": [
+          {
+            "std_no": "GB/T 19964-2024",
+            "clause_no": "5.2.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 光伏并网点频率运行范围",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 19964-2024 第5.2.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9491419474761026,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "光伏低电压穿越怎么要求",
+        "type": "faq",
+        "expected_std": "GB/T 19964-2024",
+        "expected_clause": "6.1.1",
+        "reference": "应具备低电压穿越能力，并网点电压跌落至20%额定电压时应保持并网。依据：GB/T 19964-2024 第6.1.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应具备低电压穿越能力，并网点电压跌落至20%额定电压时应保持并网。依据：GB/T 19964-2024 第6.1.1条。",
+        "sources": [
+          {
+            "std_no": "GB/T 19964-2024",
+            "clause_no": "6.1.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 光伏低电压穿越怎么要求",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 19964-2024 第6.1.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.7598313601535931,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "光伏有功功率控制有什么要求",
+        "type": "faq",
+        "expected_std": "GB/T 19964-2024",
+        "expected_clause": "6.2.1",
+        "reference": "应配置有功功率控制系统，具备有功功率调节和一次调频能力。依据：GB/T 19964-2024 第6.2.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应配置有功功率控制系统，具备有功功率调节和一次调频能力。依据：GB/T 19964-2024 第6.2.1条。",
+        "sources": [
+          {
+            "std_no": "GB/T 19964-2024",
+            "clause_no": "6.2.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 光伏有功功率控制有什么要求",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 19964-2024 第6.2.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.8955041507997711,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "光伏电站要不要装电能质量监测",
+        "type": "faq",
+        "expected_std": "GB/T 19964-2024",
+        "expected_clause": "7.1.1",
+        "reference": "应配置电能质量在线监测装置，监测电压偏差、谐波和闪变。依据：GB/T 19964-2024 第7.1.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应配置电能质量在线监测装置，监测电压偏差、谐波和闪变。依据：GB/T 19964-2024 第7.1.1条。",
+        "sources": [
+          {
+            "std_no": "GB/T 19964-2024",
+            "clause_no": "7.1.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 光伏电站要不要装电能质量监测",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 19964-2024 第7.1.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9672154183305316,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "光伏电站通信有什么要求",
+        "type": "faq",
+        "expected_std": "GB/T 19964-2024",
+        "expected_clause": "8.1.1",
+        "reference": "应满足调度机构对遥测、遥信、遥控和遥调的要求。依据：GB/T 19964-2024 第8.1.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 19964-2024 第8.1.1条（现行, 2024-03-15 实施）｜spec\n【GB/T 19964-2024 第8.1.1条】光伏发电站的通信应满足调度机构对遥测、遥信、遥控和遥调的要求。\n\n[2] GB/T 19964-2024 第5.2.2条（现行, 2024-03-15 实施）｜spec\n【GB/T 19964-2024 第5.2.2条】频率低于49.5Hz时，光伏发电站应按要求具备低频穿越能力。\n\n[3] GB/T 19964-2024 第5.2.1条（现行, 2024-03-15 实施）｜spec\n【GB/T 19964-2024 第5.2.1条】光伏发电站并网点频率在49.5Hz～50.2Hz范围内时应能正常运行。\n\n[4] GB/T 19964-2024 第6.2.1条（现行, 2024-03-15 实施）｜spec\n【GB/T 19964-2024 第6.2.1条】光伏发电站应配置有功功率控制系统，具备有功功率调节和一次调频能力。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 19964-2024",
+            "std_name": "",
+            "clause_no": "8.1.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_19964-2024_光伏发电站接入电力系统技术规定.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-15",
+            "citation": "GB/T 19964-2024 第8.1.1条（现行, 2024-03-15 实施）"
+          },
+          {
+            "std_no": "GB/T 19964-2024",
+            "std_name": "",
+            "clause_no": "5.2.2",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_19964-2024_光伏发电站接入电力系统技术规定.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-15",
+            "citation": "GB/T 19964-2024 第5.2.2条（现行, 2024-03-15 实施）"
+          },
+          {
+            "std_no": "GB/T 19964-2024",
+            "std_name": "",
+            "clause_no": "5.2.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_19964-2024_光伏发电站接入电力系统技术规定.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-15",
+            "citation": "GB/T 19964-2024 第5.2.1条（现行, 2024-03-15 实施）"
+          },
+          {
+            "std_no": "GB/T 19964-2024",
+            "std_name": "",
+            "clause_no": "6.2.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_19964-2024_光伏发电站接入电力系统技术规定.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-15",
+            "citation": "GB/T 19964-2024 第6.2.1条（现行, 2024-03-15 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9991693496704102,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.24
+      }
+    },
+    {
+      "item": {
+        "question": "储能电站站址要避开什么",
+        "type": "faq",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "4.1.2",
+        "reference": "应避开易发生火灾、爆炸、洪涝和地质灾害的区域。依据：GB/T 51048-2025 第4.1.2条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应避开易发生火灾、爆炸、洪涝和地质灾害的区域。依据：GB/T 51048-2025 第4.1.2条。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "clause_no": "4.1.2",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 储能电站站址要避开什么",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 51048-2025 第4.1.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.7669365912026037,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "储能电站消防用水量怎么确定",
+        "type": "faq",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "5.2.1",
+        "reference": "应设置消防给水系统，消防用水量应按最大单舱火灾确定。依据：GB/T 51048-2025 第5.2.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应设置消防给水系统，消防用水量应按最大单舱火灾确定。依据：GB/T 51048-2025 第5.2.1条。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "clause_no": "5.2.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 储能电站消防用水量怎么确定",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 51048-2025 第5.2.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.8876891982484315,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "电池舱要不要设火灾报警",
+        "type": "faq",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "5.2.3",
+        "reference": "应设置火灾自动报警系统，并应与消防联动控制系统联动。依据：GB/T 51048-2025 第5.2.3条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应设置火灾自动报警系统，并应与消防联动控制系统联动。依据：GB/T 51048-2025 第5.2.3条。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "clause_no": "5.2.3",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 电池舱要不要设火灾报警",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 51048-2025 第5.2.3条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9607073160824429,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "电池舱耐火极限要求",
+        "type": "faq",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "5.3.1",
+        "reference": "不应低于1.00h，舱体保温材料应采用不燃材料。依据：GB/T 51048-2025 第5.3.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "不应低于1.00h，舱体保温材料应采用不燃材料。依据：GB/T 51048-2025 第5.3.1条。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "clause_no": "5.3.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 电池舱耐火极限要求",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 51048-2025 第5.3.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.886966917897573,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "储能变流器要不要防孤岛",
+        "type": "faq",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "6.3.2",
+        "reference": "应具备防孤岛保护功能。依据：GB/T 51048-2025 第6.3.2条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应具备防孤岛保护功能。依据：GB/T 51048-2025 第6.3.2条。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "clause_no": "6.3.2",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 储能变流器要不要防孤岛",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 51048-2025 第6.3.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9174047296645351,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "储能并网点开关有什么要求",
+        "type": "faq",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "6.3.4",
+        "reference": "应设置可闭锁的并网开关，并具备明显断开点。依据：GB/T 51048-2025 第6.3.4条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应设置可闭锁的并网开关，并具备明显断开点。依据：GB/T 51048-2025 第6.3.4条。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "clause_no": "6.3.4",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 储能并网点开关有什么要求",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 51048-2025 第6.3.4条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.8461181409381012,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "储能电站要不要配能量管理系统",
+        "type": "faq",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "7.1.1",
+        "reference": "应配置能量管理系统，实现电池状态监测和充放电策略控制。依据：GB/T 51048-2025 第7.1.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应配置能量管理系统，实现电池状态监测和充放电策略控制。依据：GB/T 51048-2025 第7.1.1条。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "clause_no": "7.1.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 储能电站要不要配能量管理系统",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 51048-2025 第7.1.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9370321679640689,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "电池舱通风对可燃气体浓度有什么要求",
+        "type": "faq",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "8.2.1",
+        "reference": "应保证舱内可燃气体浓度低于爆炸下限的25%。依据：GB/T 51048-2025 第8.2.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应保证舱内可燃气体浓度低于爆炸下限的25%。依据：GB/T 51048-2025 第8.2.1条。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "clause_no": "8.2.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 电池舱通风对可燃气体浓度有什么要求",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 51048-2025 第8.2.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.974002087553644,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "储能电池舱怎么布置",
+        "type": "faq",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "5.1.1",
+        "reference": "宜采用预制舱式布置，舱内应设置可燃气体探测和排风设施。依据：GB/T 51048-2025 第5.1.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "宜采用预制舱式布置，舱内应设置可燃气体探测和排风设施。依据：GB/T 51048-2025 第5.1.1条。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "clause_no": "5.1.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 储能电池舱怎么布置",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 51048-2025 第5.1.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.7845161257179015,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "储能电站总平面布置有什么要求",
+        "type": "faq",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "4.2.1",
+        "reference": "应分区明确，电池舱与站房、围墙之间应满足防火间距要求。依据：GB/T 51048-2025 第4.2.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "应分区明确，电池舱与站房、围墙之间应满足防火间距要求。依据：GB/T 51048-2025 第4.2.1条。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "clause_no": "4.2.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "spec",
+            "source": "FAQ: 储能电站总平面布置有什么要求",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "GB/T 51048-2025 第4.2.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.853740917384261,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.002
+      }
+    },
+    {
+      "item": {
+        "question": "本工程110kV出线几回",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "1.2",
+        "reference": "110kV出线2回，35kV出线8回。依据：本工程设计说明第1.2条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "110kV出线2回，35kV出线8回。依据：本工程设计说明第1.2条。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "1.2",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "note",
+            "source": "FAQ: 本工程110kV出线几回",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第1.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9180227540876972,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "本工程主变规模和电压比",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "4.2",
+        "reference": "终期2台50MVA主变，电压比110±8×1.25%/37kV。依据：本工程设计说明第1.1条、第4.2条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "终期2台50MVA主变，电压比110±8×1.25%/37kV。依据：本工程设计说明第1.1条、第4.2条。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "4.2",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "note",
+            "source": "FAQ: 本工程主变规模和电压比",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第4.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9661733670325028,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "本工程设计范围包括什么",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "3.1",
+        "reference": "包括电气一次、电气二次及土建配合。依据：本工程设计说明第3.1条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "包括电气一次、电气二次及土建配合。依据：本工程设计说明第3.1条。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "3.1",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "note",
+            "source": "FAQ: 本工程设计范围包括什么",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第3.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.8670405026609554,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "站外电源线路在不在设计范围",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "3.2",
+        "reference": "不在。站外电源线路及对侧间隔改造不在本工程设计范围内。依据：本工程设计说明第3.2条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "不在。站外电源线路及对侧间隔改造不在本工程设计范围内。依据：本工程设计说明第3.2条。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "3.2",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "note",
+            "source": "FAQ: 站外电源线路在不在设计范围",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第3.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.9644870534903467,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "本工程无功补偿怎么考虑",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "1.2",
+        "reference": "按每台主变2组电容器考虑。依据：本工程设计说明第1.2条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "按每台主变2组电容器考虑。依据：本工程设计说明第1.2条。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "1.2",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "note",
+            "source": "FAQ: 本工程无功补偿怎么考虑",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第1.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.8500018114065823,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "本站值班方式是什么",
+        "type": "faq",
+        "expected_std": "",
+        "expected_clause": "1.3",
+        "reference": "按无人值班有人值守设计，土建按终期规模一次建成。依据：本工程设计说明第1.3条。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "按无人值班有人值守设计，土建按终期规模一次建成。依据：本工程设计说明第1.3条。",
+        "sources": [
+          {
+            "std_no": "nan",
+            "clause_no": "1.3",
+            "doc_title": "FAQ 标准答案",
+            "doc_type": "note",
+            "source": "FAQ: 本站值班方式是什么",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "nan 第1.3条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.8012715144720602,
+        "strategy": "FAQ 精确匹配",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.001
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50059-2011 第6.1.3条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "6.1.3",
+        "reference": "【GB 50059-2011 第6.1.3条】 接地网的接地电阻应按入地故障电流和允许电位差计算确定。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50059-2011 第6.1.3条（现行, 2012-08-01 实施）｜spec\n【GB 50059-2011 第6.1.3条】接地网的接地电阻应按入地故障电流和允许电位差计算确定。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "std_name": "",
+            "clause_no": "6.1.3",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50059-2011_35kV～110kV变电站设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-08-01",
+            "citation": "GB 50059-2011 第6.1.3条（现行, 2012-08-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.064
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50059-2011 第4.1.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "4.1.1",
+        "reference": "【GB 50059-2011 第4.1.1条】 电气主接线应根据变电站的电压等级、出线回路数、设备特点及运行要求确定。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50059-2011 第4.1.1条（现行, 2012-08-01 实施）｜spec\n【GB 50059-2011 第4.1.1条】电气主接线应根据变电站的电压等级、出线回路数、设备特点及运行要求确定。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "std_name": "",
+            "clause_no": "4.1.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50059-2011_35kV～110kV变电站设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-08-01",
+            "citation": "GB 50059-2011 第4.1.1条（现行, 2012-08-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.075
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 14285-2023 第6.1.2条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 14285-2023",
+        "expected_clause": "6.1.2",
+        "reference": "【GB/T 14285-2023 第6.1.2条】 备用电源自动投入装置应保证在工作电源断开后延时投入，且只动作一次。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 14285-2023 第6.1.2条（现行, 2024-03-01 实施）｜spec\n【GB/T 14285-2023 第6.1.2条】备用电源自动投入装置应保证在工作电源断开后延时投入，且只动作一次。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "std_name": "",
+            "clause_no": "6.1.2",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_14285-2023_继电保护和安全自动装置技术规程.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-01",
+            "citation": "GB/T 14285-2023 第6.1.2条（现行, 2024-03-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.06
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50059-2011 第3.1.3条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "3.1.3",
+        "reference": "【GB 50059-2011 第3.1.3条】 变电站站址选择应符合城乡规划，并应避开地质灾害易发区、洪涝威胁区和严重污染源。",
+        "should_refuse": false,
+        "expected_mandatory": true
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50059-2011 第3.1.3条（现行, 2012-08-01 实施）｜spec/强制性条文\n【GB 50059-2011 第3.1.3条】变电站站址选择应符合城乡规划，并应避开地质灾害易发区、洪涝威胁区和严重污染源。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "std_name": "",
+            "clause_no": "3.1.3",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50059-2011_35kV～110kV变电站设计规范.txt",
+            "is_mandatory": true,
+            "std_status": "current",
+            "effective_date": "2012-08-01",
+            "citation": "GB 50059-2011 第3.1.3条（现行, 2012-08-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.059
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 19964-2024 第5.1.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 19964-2024",
+        "expected_clause": "5.1.1",
+        "reference": "【GB/T 19964-2024 第5.1.1条】 光伏发电站并网点的电压偏差不应超过额定电压的±7%。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 19964-2024 第5.1.1条（现行, 2024-03-15 实施）｜spec\n【GB/T 19964-2024 第5.1.1条】光伏发电站并网点的电压偏差不应超过额定电压的±7%。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 19964-2024",
+            "std_name": "",
+            "clause_no": "5.1.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_19964-2024_光伏发电站接入电力系统技术规定.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-15",
+            "citation": "GB/T 19964-2024 第5.1.1条（现行, 2024-03-15 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.06
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50054-2011 第7.4.2条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "7.4.2",
+        "reference": "【GB 50054-2011 第7.4.2条】 接地故障保护的动作时间应与配电系统的接地型式相适应。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50054-2011 第7.4.2条（现行, 2012-06-01 实施）｜spec\n【GB 50054-2011 第7.4.2条】接地故障保护的动作时间应与配电系统的接地型式相适应。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "std_name": "",
+            "clause_no": "7.4.2",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50054-2011_低压配电设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-06-01",
+            "citation": "GB 50054-2011 第7.4.2条（现行, 2012-06-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.065
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50054-2011 第1.0.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "1.0.1",
+        "reference": "【GB 50054-2011 第1.0.1条】 低压配电设计应执行国家技术经济政策，做到安全可靠、技术先进、经济合理。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50054-2011 第1.0.1条（现行, 2012-06-01 实施）｜spec\n【GB 50054-2011 第1.0.1条】低压配电设计应执行国家技术经济政策，做到安全可靠、技术先进、经济合理。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "std_name": "",
+            "clause_no": "1.0.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50054-2011_低压配电设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-06-01",
+            "citation": "GB 50054-2011 第1.0.1条（现行, 2012-06-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.061
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 19964-2024 第7.1.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 19964-2024",
+        "expected_clause": "7.1.1",
+        "reference": "【GB/T 19964-2024 第7.1.1条】 光伏发电站应配置电能质量在线监测装置，监测电压偏差、谐波和闪变。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 19964-2024 第7.1.1条（现行, 2024-03-15 实施）｜spec\n【GB/T 19964-2024 第7.1.1条】光伏发电站应配置电能质量在线监测装置，监测电压偏差、谐波和闪变。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 19964-2024",
+            "std_name": "",
+            "clause_no": "7.1.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_19964-2024_光伏发电站接入电力系统技术规定.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-15",
+            "citation": "GB/T 19964-2024 第7.1.1条（现行, 2024-03-15 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.068
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 51048-2025 第6.3.4条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "6.3.4",
+        "reference": "【GB/T 51048-2025 第6.3.4条】 储能电站的并网点应设置可闭锁的并网开关，并具备明显断开点。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 51048-2025 第6.3.4条（现行, 2026-04-01 实施）｜spec\n【GB/T 51048-2025 第6.3.4条】储能电站的并网点应设置可闭锁的并网开关，并具备明显断开点。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "std_name": "",
+            "clause_no": "6.3.4",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_51048-2025_电化学储能电站设计标准.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2026-04-01",
+            "citation": "GB/T 51048-2025 第6.3.4条（现行, 2026-04-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.061
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50059-2011 第4.2.3条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "4.2.3",
+        "reference": "【GB 50059-2011 第4.2.3条】 35kV～110kV母线应装设电压互感器，用于测量、保护及同期。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50059-2011 第4.2.3条（现行, 2012-08-01 实施）｜spec\n【GB 50059-2011 第4.2.3条】35kV～110kV母线应装设电压互感器，用于测量、保护及同期。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "std_name": "",
+            "clause_no": "4.2.3",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50059-2011_35kV～110kV变电站设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-08-01",
+            "citation": "GB 50059-2011 第4.2.3条（现行, 2012-08-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.061
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 51048-2025 第5.2.3条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "5.2.3",
+        "reference": "【GB/T 51048-2025 第5.2.3条】 电池舱内应设置火灾自动报警系统，并应与消防联动控制系统联动。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 51048-2025 第5.2.3条（现行, 2026-04-01 实施）｜spec\n【GB/T 51048-2025 第5.2.3条】电池舱内应设置火灾自动报警系统，并应与消防联动控制系统联动。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "std_name": "",
+            "clause_no": "5.2.3",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_51048-2025_电化学储能电站设计标准.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2026-04-01",
+            "citation": "GB/T 51048-2025 第5.2.3条（现行, 2026-04-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.062
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50059-2011 第4.3.2条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "4.3.2",
+        "reference": "【GB 50059-2011 第4.3.2条】 站用电源应满足全站停电时的通信、监控和事故照明用电要求。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50059-2011 第4.3.2条（现行, 2012-08-01 实施）｜spec\n【GB 50059-2011 第4.3.2条】站用电源应满足全站停电时的通信、监控和事故照明用电要求。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "std_name": "",
+            "clause_no": "4.3.2",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50059-2011_35kV～110kV变电站设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-08-01",
+            "citation": "GB 50059-2011 第4.3.2条（现行, 2012-08-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.085
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50054-2011 第5.2.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "5.2.1",
+        "reference": "【GB 50054-2011 第5.2.1条 表5.2.1 聚氯乙烯绝缘电缆载流量（A）】截面(mm²)=16；铜芯空气中=72；铜芯穿管=60；铝芯空气中=55",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50054-2011 第5.2.1条（现行, 2012-06-01 实施）｜spec\n【GB 50054-2011 第5.2.1条 表5.2.1 聚氯乙烯绝缘电缆载流量（A）】\n截面(mm²) | 铜芯空气中 | 铜芯穿管 | 铝芯空气中\n16 | 72 | 60 | 55\n25 | 95 | 79 | 72\n35 | 118 | 98 | 89\n50 | 141 | 118 | 108\n70 | 176 | 148 | 136\n95 | 210 | 178 | 164\n120 | 240 | 203 | 188\n\n[2] GB 50054-2011 第5.2.1条（现行, 2012-06-01 实施）｜spec\n【GB 50054-2011 第5.2.1条】电缆载流量应按敷设方式、环境温度和并列根数进行校正。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "std_name": "",
+            "clause_no": "5.2.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50054-2011_低压配电设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-06-01",
+            "citation": "GB 50054-2011 第5.2.1条（现行, 2012-06-01 实施）"
+          },
+          {
+            "std_no": "GB 50054-2011",
+            "std_name": "",
+            "clause_no": "5.2.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50054-2011_低压配电设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-06-01",
+            "citation": "GB 50054-2011 第5.2.1条（现行, 2012-06-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.064
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 19964-2024 第6.2.3条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 19964-2024",
+        "expected_clause": "6.2.3",
+        "reference": "【GB/T 19964-2024 第6.2.3条】 光伏发电站的无功容量应满足并网点电压调节和故障恢复的要求。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 19964-2024 第6.2.3条（现行, 2024-03-15 实施）｜spec\n【GB/T 19964-2024 第6.2.3条】光伏发电站的无功容量应满足并网点电压调节和故障恢复的要求。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 19964-2024",
+            "std_name": "",
+            "clause_no": "6.2.3",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_19964-2024_光伏发电站接入电力系统技术规定.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-15",
+            "citation": "GB/T 19964-2024 第6.2.3条（现行, 2024-03-15 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.06
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 51048-2025 第5.2.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "5.2.1",
+        "reference": "【GB/T 51048-2025 第5.2.1条】 储能电站应设置消防给水系统，消防用水量应按最大单舱火灾确定。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 51048-2025 第5.2.1条（现行, 2026-04-01 实施）｜spec\n【GB/T 51048-2025 第5.2.1条】储能电站应设置消防给水系统，消防用水量应按最大单舱火灾确定。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "std_name": "",
+            "clause_no": "5.2.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_51048-2025_电化学储能电站设计标准.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2026-04-01",
+            "citation": "GB/T 51048-2025 第5.2.1条（现行, 2026-04-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.066
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 51048-2025 第7.1.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "7.1.1",
+        "reference": "【GB/T 51048-2025 第7.1.1条】 储能电站应配置能量管理系统，实现电池状态监测和充放电策略控制。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 51048-2025 第7.1.1条（现行, 2026-04-01 实施）｜spec\n【GB/T 51048-2025 第7.1.1条】储能电站应配置能量管理系统，实现电池状态监测和充放电策略控制。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "std_name": "",
+            "clause_no": "7.1.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_51048-2025_电化学储能电站设计标准.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2026-04-01",
+            "citation": "GB/T 51048-2025 第7.1.1条（现行, 2026-04-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.064
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 19964-2024 第5.2.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 19964-2024",
+        "expected_clause": "5.2.1",
+        "reference": "【GB/T 19964-2024 第5.2.1条】 光伏发电站并网点频率在49.5Hz～50.2Hz范围内时应能正常运行。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 19964-2024 第5.2.1条（现行, 2024-03-15 实施）｜spec\n【GB/T 19964-2024 第5.2.1条】光伏发电站并网点频率在49.5Hz～50.2Hz范围内时应能正常运行。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 19964-2024",
+            "std_name": "",
+            "clause_no": "5.2.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_19964-2024_光伏发电站接入电力系统技术规定.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-15",
+            "citation": "GB/T 19964-2024 第5.2.1条（现行, 2024-03-15 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.061
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50059-2011 第5.2.2条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "5.2.2",
+        "reference": "【GB 50059-2011 第5.2.2条】 电缆夹层应设置独立的防火分区，并应设置火灾自动报警装置。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50059-2011 第5.2.2条（现行, 2012-08-01 实施）｜spec\n【GB 50059-2011 第5.2.2条】电缆夹层应设置独立的防火分区，并应设置火灾自动报警装置。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "std_name": "",
+            "clause_no": "5.2.2",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50059-2011_35kV～110kV变电站设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-08-01",
+            "citation": "GB 50059-2011 第5.2.2条（现行, 2012-08-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.063
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 51048-2025 第6.3.2条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "6.3.2",
+        "reference": "【GB/T 51048-2025 第6.3.2条】 储能变流器应具备防孤岛保护功能。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 51048-2025 第6.3.2条（现行, 2026-04-01 实施）｜spec\n【GB/T 51048-2025 第6.3.2条】储能变流器应具备防孤岛保护功能。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "std_name": "",
+            "clause_no": "6.3.2",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_51048-2025_电化学储能电站设计标准.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2026-04-01",
+            "citation": "GB/T 51048-2025 第6.3.2条（现行, 2026-04-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.063
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 51048-2025 第5.1.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "5.1.1",
+        "reference": "【GB/T 51048-2025 第5.1.1条】 电池舱宜采用预制舱式布置，舱内应设置可燃气体探测和排风设施。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 51048-2025 第5.1.1条（现行, 2026-04-01 实施）｜spec\n【GB/T 51048-2025 第5.1.1条】电池舱宜采用预制舱式布置，舱内应设置可燃气体探测和排风设施。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "std_name": "",
+            "clause_no": "5.1.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_51048-2025_电化学储能电站设计标准.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2026-04-01",
+            "citation": "GB/T 51048-2025 第5.1.1条（现行, 2026-04-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.061
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50059-2011 第3.2.2条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "3.2.2",
+        "reference": "【GB 50059-2011 第3.2.2条】 主变压器台数和容量应根据负荷性质、供电可靠性要求和经济运行确定。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50059-2011 第3.2.2条（现行, 2012-08-01 实施）｜spec\n【GB 50059-2011 第3.2.2条】主变压器台数和容量应根据负荷性质、供电可靠性要求和经济运行确定。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "std_name": "",
+            "clause_no": "3.2.2",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50059-2011_35kV～110kV变电站设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-08-01",
+            "citation": "GB 50059-2011 第3.2.2条（现行, 2012-08-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.065
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 14285-2023 第4.1.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 14285-2023",
+        "expected_clause": "4.1.1",
+        "reference": "【GB/T 14285-2023 第4.1.1条】 继电保护应满足可靠性、选择性、灵敏性和速动性的要求。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 14285-2023 第4.1.1条（现行, 2024-03-01 实施）｜spec\n【GB/T 14285-2023 第4.1.1条】继电保护应满足可靠性、选择性、灵敏性和速动性的要求。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "std_name": "",
+            "clause_no": "4.1.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_14285-2023_继电保护和安全自动装置技术规程.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-01",
+            "citation": "GB/T 14285-2023 第4.1.1条（现行, 2024-03-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.067
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 14285-2023 第4.2.2条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 14285-2023",
+        "expected_clause": "4.2.2",
+        "reference": "【GB/T 14285-2023 第4.2.2条】 110kV线路应配置相间距离保护和接地距离保护，并宜配置零序电流保护。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 14285-2023 第4.2.2条（现行, 2024-03-01 实施）｜spec\n【GB/T 14285-2023 第4.2.2条】110kV线路应配置相间距离保护和接地距离保护，并宜配置零序电流保护。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "std_name": "",
+            "clause_no": "4.2.2",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_14285-2023_继电保护和安全自动装置技术规程.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-01",
+            "citation": "GB/T 14285-2023 第4.2.2条（现行, 2024-03-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.061
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50054-2011 第1.0.2条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "1.0.2",
+        "reference": "【GB 50054-2011 第1.0.2条】 低压配电设计应采用符合国家现行有关标准的电工产品，并应满足使用环境条件。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50054-2011 第1.0.2条（现行, 2012-06-01 实施）｜spec\n【GB 50054-2011 第1.0.2条】低压配电设计应采用符合国家现行有关标准的电工产品，并应满足使用环境条件。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "std_name": "",
+            "clause_no": "1.0.2",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50054-2011_低压配电设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-06-01",
+            "citation": "GB 50054-2011 第1.0.2条（现行, 2012-06-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.065
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 14285-2023 第7.1.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 14285-2023",
+        "expected_clause": "7.1.1",
+        "reference": "【GB/T 14285-2023 第7.1.1条】 继电保护装置的整定值应由专业人员进行整定计算，并履行审批手续。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 14285-2023 第7.1.1条（现行, 2024-03-01 实施）｜spec\n【GB/T 14285-2023 第7.1.1条】继电保护装置的整定值应由专业人员进行整定计算，并履行审批手续。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "std_name": "",
+            "clause_no": "7.1.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_14285-2023_继电保护和安全自动装置技术规程.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-01",
+            "citation": "GB/T 14285-2023 第7.1.1条（现行, 2024-03-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.059
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 14285-2023 第8.1.2条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 14285-2023",
+        "expected_clause": "8.1.2",
+        "reference": "【GB/T 14285-2023 第8.1.2条】 保护装置应具备故障录波和事件记录功能。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 14285-2023 第8.1.2条（现行, 2024-03-01 实施）｜spec\n【GB/T 14285-2023 第8.1.2条】保护装置应具备故障录波和事件记录功能。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "std_name": "",
+            "clause_no": "8.1.2",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_14285-2023_继电保护和安全自动装置技术规程.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-01",
+            "citation": "GB/T 14285-2023 第8.1.2条（现行, 2024-03-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.06
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 51048-2025 第8.2.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "8.2.1",
+        "reference": "【GB/T 51048-2025 第8.2.1条】 电池舱的通风系统应保证舱内可燃气体浓度低于爆炸下限的25%。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 51048-2025 第8.2.1条（现行, 2026-04-01 实施）｜spec\n【GB/T 51048-2025 第8.2.1条】电池舱的通风系统应保证舱内可燃气体浓度低于爆炸下限的25%。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "std_name": "",
+            "clause_no": "8.2.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_51048-2025_电化学储能电站设计标准.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2026-04-01",
+            "citation": "GB/T 51048-2025 第8.2.1条（现行, 2026-04-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.059
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50054-2011 第4.2.6条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "4.2.6",
+        "reference": "【GB 50054-2011 第4.2.6条】 线路应避开热源、腐蚀性介质和易受机械损伤的场所。线路穿越防火分区时应采取防火封堵措施。",
+        "should_refuse": false,
+        "expected_mandatory": true
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50054-2011 第4.2.6条（现行, 2012-06-01 实施）｜spec/强制性条文\n【GB 50054-2011 第4.2.6条】配电线路的敷设应符合下列规定：\n线路应避开热源、腐蚀性介质和易受机械损伤的场所。\n线路穿越防火分区时应采取防火封堵措施。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "std_name": "",
+            "clause_no": "4.2.6",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50054-2011_低压配电设计规范.txt",
+            "is_mandatory": true,
+            "std_status": "current",
+            "effective_date": "2012-06-01",
+            "citation": "GB 50054-2011 第4.2.6条（现行, 2012-06-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.067
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 14285-2023 第8.2.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 14285-2023",
+        "expected_clause": "8.2.1",
+        "reference": "【GB/T 14285-2023 第8.2.1条】 保护装置的直流电源应采用辐射式供电，并应设置独立的保护电源回路。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 14285-2023 第8.2.1条（现行, 2024-03-01 实施）｜spec\n【GB/T 14285-2023 第8.2.1条】保护装置的直流电源应采用辐射式供电，并应设置独立的保护电源回路。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "std_name": "",
+            "clause_no": "8.2.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_14285-2023_继电保护和安全自动装置技术规程.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-01",
+            "citation": "GB/T 14285-2023 第8.2.1条（现行, 2024-03-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.066
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50059-2011 第5.1.4条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "5.1.4",
+        "reference": "【GB 50059-2011 第5.1.4条 表5.1.4 屋内配电装置最小通道宽度（mm）】通道类型=柜后检修通道；单列布置=800；双列布置=900",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50059-2011 第5.1.4条（现行, 2012-08-01 实施）｜spec\n【GB 50059-2011 第5.1.4条 表5.1.4 屋内配电装置最小通道宽度（mm）】\n通道类型 | 单列布置 | 双列布置\n柜后检修通道 | 800 | 900\n柜前操作通道 | 1500 | 2000\n\n[2] GB 50059-2011 第5.1.4条（现行, 2012-08-01 实施）｜spec\n【GB 50059-2011 第5.1.4条】屋内配电装置的通道宽度应根据设备外形尺寸、运行维护和检修要求确定。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "std_name": "",
+            "clause_no": "5.1.4",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50059-2011_35kV～110kV变电站设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-08-01",
+            "citation": "GB 50059-2011 第5.1.4条（现行, 2012-08-01 实施）"
+          },
+          {
+            "std_no": "GB 50059-2011",
+            "std_name": "",
+            "clause_no": "5.1.4",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50059-2011_35kV～110kV变电站设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-08-01",
+            "citation": "GB 50059-2011 第5.1.4条（现行, 2012-08-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.064
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 19964-2024 第5.2.2条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 19964-2024",
+        "expected_clause": "5.2.2",
+        "reference": "【GB/T 19964-2024 第5.2.2条】 频率低于49.5Hz时，光伏发电站应按要求具备低频穿越能力。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 19964-2024 第5.2.2条（现行, 2024-03-15 实施）｜spec\n【GB/T 19964-2024 第5.2.2条】频率低于49.5Hz时，光伏发电站应按要求具备低频穿越能力。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 19964-2024",
+            "std_name": "",
+            "clause_no": "5.2.2",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_19964-2024_光伏发电站接入电力系统技术规定.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-15",
+            "citation": "GB/T 19964-2024 第5.2.2条（现行, 2024-03-15 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.063
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 51048-2025 第4.1.2条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "4.1.2",
+        "reference": "【GB/T 51048-2025 第4.1.2条】 储能电站站址应避开易发生火灾、爆炸、洪涝和地质灾害的区域。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 51048-2025 第4.1.2条（现行, 2026-04-01 实施）｜spec\n【GB/T 51048-2025 第4.1.2条】储能电站站址应避开易发生火灾、爆炸、洪涝和地质灾害的区域。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "std_name": "",
+            "clause_no": "4.1.2",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_51048-2025_电化学储能电站设计标准.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2026-04-01",
+            "citation": "GB/T 51048-2025 第4.1.2条（现行, 2026-04-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.059
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 51048-2025 第4.2.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "4.2.1",
+        "reference": "【GB/T 51048-2025 第4.2.1条】 储能电站的总平面布置应分区明确，电池舱与站房、围墙之间应满足防火间距要求。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 51048-2025 第4.2.1条（现行, 2026-04-01 实施）｜spec\n【GB/T 51048-2025 第4.2.1条】储能电站的总平面布置应分区明确，电池舱与站房、围墙之间应满足防火间距要求。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "std_name": "",
+            "clause_no": "4.2.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_51048-2025_电化学储能电站设计标准.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2026-04-01",
+            "citation": "GB/T 51048-2025 第4.2.1条（现行, 2026-04-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.062
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 19964-2024 第6.2.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 19964-2024",
+        "expected_clause": "6.2.1",
+        "reference": "【GB/T 19964-2024 第6.2.1条】 光伏发电站应配置有功功率控制系统，具备有功功率调节和一次调频能力。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 19964-2024 第6.2.1条（现行, 2024-03-15 实施）｜spec\n【GB/T 19964-2024 第6.2.1条】光伏发电站应配置有功功率控制系统，具备有功功率调节和一次调频能力。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 19964-2024",
+            "std_name": "",
+            "clause_no": "6.2.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_19964-2024_光伏发电站接入电力系统技术规定.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-15",
+            "citation": "GB/T 19964-2024 第6.2.1条（现行, 2024-03-15 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.076
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50059-2011 第4.1.5条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "4.1.5",
+        "reference": "【GB 50059-2011 第4.1.5条】 35kV～110kV母线宜采用单母线或单母线分段接线，重要变电站可采用双母线接线。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50059-2011 第4.1.5条（现行, 2012-08-01 实施）｜spec\n【GB 50059-2011 第4.1.5条】35kV～110kV母线宜采用单母线或单母线分段接线，重要变电站可采用双母线接线。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "std_name": "",
+            "clause_no": "4.1.5",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50059-2011_35kV～110kV变电站设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-08-01",
+            "citation": "GB 50059-2011 第4.1.5条（现行, 2012-08-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.064
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 51048-2025 第5.3.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "5.3.1",
+        "reference": "【GB/T 51048-2025 第5.3.1条】 电池舱的耐火极限不应低于1.00h，舱体保温材料应采用不燃材料。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 51048-2025 第5.3.1条（现行, 2026-04-01 实施）｜spec\n【GB/T 51048-2025 第5.3.1条】电池舱的耐火极限不应低于1.00h，舱体保温材料应采用不燃材料。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "std_name": "",
+            "clause_no": "5.3.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_51048-2025_电化学储能电站设计标准.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2026-04-01",
+            "citation": "GB/T 51048-2025 第5.3.1条（现行, 2026-04-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.065
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 14285-2023 第5.1.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 14285-2023",
+        "expected_clause": "5.1.1",
+        "reference": "【GB/T 14285-2023 第5.1.1条】 35kV及以下线路宜采用电流保护，必要时可配置距离保护。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 14285-2023 第5.1.1条（现行, 2024-03-01 实施）｜spec\n【GB/T 14285-2023 第5.1.1条】35kV及以下线路宜采用电流保护，必要时可配置距离保护。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "std_name": "",
+            "clause_no": "5.1.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_14285-2023_继电保护和安全自动装置技术规程.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-01",
+            "citation": "GB/T 14285-2023 第5.1.1条（现行, 2024-03-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.064
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 14285-2023 第5.2.3条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 14285-2023",
+        "expected_clause": "5.2.3",
+        "reference": "【GB/T 14285-2023 第5.2.3条】 变压器应配置差动保护、瓦斯保护和过流保护。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 14285-2023 第5.2.3条（现行, 2024-03-01 实施）｜spec\n【GB/T 14285-2023 第5.2.3条】变压器应配置差动保护、瓦斯保护和过流保护。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "std_name": "",
+            "clause_no": "5.2.3",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_14285-2023_继电保护和安全自动装置技术规程.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-01",
+            "citation": "GB/T 14285-2023 第5.2.3条（现行, 2024-03-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.06
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50054-2011 第3.1.12条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "3.1.12",
+        "reference": "【GB 50054-2011 第3.1.12条】 过负荷保护电器应装设在回路首端，其额定电流不应小于回路计算电流，且不应大于导体允许持续载流量。",
+        "should_refuse": false,
+        "expected_mandatory": true
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50054-2011 第3.1.12条（现行, 2012-06-01 实施）｜spec/强制性条文\n【GB 50054-2011 第3.1.12条】过负荷保护电器应装设在回路首端，其额定电流不应小于回路计算电流，且不应大于导体允许持续载流量。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "std_name": "",
+            "clause_no": "3.1.12",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50054-2011_低压配电设计规范.txt",
+            "is_mandatory": true,
+            "std_status": "current",
+            "effective_date": "2012-06-01",
+            "citation": "GB 50054-2011 第3.1.12条（现行, 2012-06-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.058
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50054-2011 第3.1.4条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "3.1.4",
+        "reference": "【GB 50054-2011 第3.1.4条】 导体截面应满足载流量、短路热稳定和电压损失的要求。导体截面应满足机械强度的要求。",
+        "should_refuse": false,
+        "expected_mandatory": true
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50054-2011 第3.1.4条（现行, 2012-06-01 实施）｜spec/强制性条文\n【GB 50054-2011 第3.1.4条】导体截面应按下列规定选择：\n导体截面应满足载流量、短路热稳定和电压损失的要求。\n导体截面应满足机械强度的要求。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "std_name": "",
+            "clause_no": "3.1.4",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50054-2011_低压配电设计规范.txt",
+            "is_mandatory": true,
+            "std_status": "current",
+            "effective_date": "2012-06-01",
+            "citation": "GB 50054-2011 第3.1.4条（现行, 2012-06-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.066
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50059-2011 第3.3.4条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "3.3.4",
+        "reference": "【GB 50059-2011 第3.3.4条】 35kV～110kV配电装置宜采用屋内或屋外布置，布置方式应满足检修、试验和带电作业的安全距离要求。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50059-2011 第3.3.4条（现行, 2012-08-01 实施）｜spec\n【GB 50059-2011 第3.3.4条】35kV～110kV配电装置宜采用屋内或屋外布置，布置方式应满足检修、试验和带电作业的安全距离要求。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "std_name": "",
+            "clause_no": "3.3.4",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50059-2011_35kV～110kV变电站设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-08-01",
+            "citation": "GB 50059-2011 第3.3.4条（现行, 2012-08-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.062
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 19964-2024 第4.1.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 19964-2024",
+        "expected_clause": "4.1.1",
+        "reference": "【GB/T 19964-2024 第4.1.1条】 光伏发电站接入电力系统前应开展接入系统设计，并通过技术评审。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 19964-2024 第4.1.1条（现行, 2024-03-15 实施）｜spec\n【GB/T 19964-2024 第4.1.1条】光伏发电站接入电力系统前应开展接入系统设计，并通过技术评审。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 19964-2024",
+            "std_name": "",
+            "clause_no": "4.1.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_19964-2024_光伏发电站接入电力系统技术规定.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-15",
+            "citation": "GB/T 19964-2024 第4.1.1条（现行, 2024-03-15 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.062
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 51048-2025 第6.1.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 51048-2025",
+        "expected_clause": "6.1.1",
+        "reference": "【GB/T 51048-2025 第6.1.1条】 储能电站的电气主接线应满足运行、检修和扩建的要求。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 51048-2025 第6.1.1条（现行, 2026-04-01 实施）｜spec\n【GB/T 51048-2025 第6.1.1条】储能电站的电气主接线应满足运行、检修和扩建的要求。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 51048-2025",
+            "std_name": "",
+            "clause_no": "6.1.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_51048-2025_电化学储能电站设计标准.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2026-04-01",
+            "citation": "GB/T 51048-2025 第6.1.1条（现行, 2026-04-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.059
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 19964-2024 第6.1.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 19964-2024",
+        "expected_clause": "6.1.1",
+        "reference": "【GB/T 19964-2024 第6.1.1条】 光伏发电站应具备低电压穿越能力，并网点电压跌落至20%额定电压时应保持并网。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 19964-2024 第6.1.1条（现行, 2024-03-15 实施）｜spec\n【GB/T 19964-2024 第6.1.1条】光伏发电站应具备低电压穿越能力，并网点电压跌落至20%额定电压时应保持并网。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 19964-2024",
+            "std_name": "",
+            "clause_no": "6.1.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_19964-2024_光伏发电站接入电力系统技术规定.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-15",
+            "citation": "GB/T 19964-2024 第6.1.1条（现行, 2024-03-15 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.061
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 14285-2023 第4.1.3条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 14285-2023",
+        "expected_clause": "4.1.3",
+        "reference": "【GB/T 14285-2023 第4.1.3条】 继电保护装置应优先采用具有成熟运行经验的数字式保护装置。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 14285-2023 第4.1.3条（现行, 2024-03-01 实施）｜spec\n【GB/T 14285-2023 第4.1.3条】继电保护装置应优先采用具有成熟运行经验的数字式保护装置。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "std_name": "",
+            "clause_no": "4.1.3",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_14285-2023_继电保护和安全自动装置技术规程.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-01",
+            "citation": "GB/T 14285-2023 第4.1.3条（现行, 2024-03-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.057
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50054-2011 第3.2.13条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "3.2.13",
+        "reference": "【GB 50054-2011 第3.2.13条】 隔离电器应能将所在回路与电源可靠断开，并应有明显的断开点或标志。",
+        "should_refuse": false,
+        "expected_mandatory": true
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50054-2011 第3.2.13条（现行, 2012-06-01 实施）｜spec/强制性条文\n【GB 50054-2011 第3.2.13条】隔离电器应能将所在回路与电源可靠断开，并应有明显的断开点或标志。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "std_name": "",
+            "clause_no": "3.2.13",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50054-2011_低压配电设计规范.txt",
+            "is_mandatory": true,
+            "std_status": "current",
+            "effective_date": "2012-06-01",
+            "citation": "GB 50054-2011 第3.2.13条（现行, 2012-06-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.06
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 19964-2024 第5.1.3条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 19964-2024",
+        "expected_clause": "5.1.3",
+        "reference": "【GB/T 19964-2024 第5.1.3条】 光伏发电站应具备无功电压调节能力，功率因数应在超前0.95至滞后0.95范围内可调。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 19964-2024 第5.1.3条（现行, 2024-03-15 实施）｜spec\n【GB/T 19964-2024 第5.1.3条】光伏发电站应具备无功电压调节能力，功率因数应在超前0.95至滞后0.95范围内可调。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 19964-2024",
+            "std_name": "",
+            "clause_no": "5.1.3",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_19964-2024_光伏发电站接入电力系统技术规定.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-15",
+            "citation": "GB/T 19964-2024 第5.1.3条（现行, 2024-03-15 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.06
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50054-2011 第3.1.10条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "3.1.10",
+        "reference": "【GB 50054-2011 第3.1.10条】 短路保护电器应装设在每段线路的电源侧；当满足选择性要求时，可装设在线路的中间。",
+        "should_refuse": false,
+        "expected_mandatory": true
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50054-2011 第3.1.10条（现行, 2012-06-01 实施）｜spec/强制性条文\n【GB 50054-2011 第3.1.10条】短路保护电器应装设在每段线路的电源侧；当满足选择性要求时，可装设在线路的中间。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "std_name": "",
+            "clause_no": "3.1.10",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50054-2011_低压配电设计规范.txt",
+            "is_mandatory": true,
+            "std_status": "current",
+            "effective_date": "2012-06-01",
+            "citation": "GB 50054-2011 第3.1.10条（现行, 2012-06-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.061
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50054-2011 第3.1.7条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "3.1.7",
+        "reference": "【GB 50054-2011 第3.1.7条】 保护电器应能分断其安装处的预期短路电流。",
+        "should_refuse": false,
+        "expected_mandatory": true
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50054-2011 第3.1.7条（现行, 2012-06-01 实施）｜spec/强制性条文\n【GB 50054-2011 第3.1.7条】配电线路应装设短路保护和过负荷保护。\n保护电器应能分断其安装处的预期短路电流。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "std_name": "",
+            "clause_no": "3.1.7",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50054-2011_低压配电设计规范.txt",
+            "is_mandatory": true,
+            "std_status": "current",
+            "effective_date": "2012-06-01",
+            "citation": "GB 50054-2011 第3.1.7条（现行, 2012-06-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.063
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 19964-2024 第8.1.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 19964-2024",
+        "expected_clause": "8.1.1",
+        "reference": "【GB/T 19964-2024 第8.1.1条】 光伏发电站的通信应满足调度机构对遥测、遥信、遥控和遥调的要求。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 19964-2024 第8.1.1条（现行, 2024-03-15 实施）｜spec\n【GB/T 19964-2024 第8.1.1条】光伏发电站的通信应满足调度机构对遥测、遥信、遥控和遥调的要求。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 19964-2024",
+            "std_name": "",
+            "clause_no": "8.1.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_19964-2024_光伏发电站接入电力系统技术规定.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-15",
+            "citation": "GB/T 19964-2024 第8.1.1条（现行, 2024-03-15 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.059
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 14285-2023 第4.3.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB/T 14285-2023",
+        "expected_clause": "4.3.1",
+        "reference": "【GB/T 14285-2023 第4.3.1条】 110kV母线应配置母线保护，母线保护应能正确识别区内外故障。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB/T 14285-2023 第4.3.1条（现行, 2024-03-01 实施）｜spec\n【GB/T 14285-2023 第4.3.1条】110kV母线应配置母线保护，母线保护应能正确识别区内外故障。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "std_name": "",
+            "clause_no": "4.3.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_14285-2023_继电保护和安全自动装置技术规程.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-01",
+            "citation": "GB/T 14285-2023 第4.3.1条（现行, 2024-03-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.06
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50054-2011 第7.4.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50054-2011",
+        "expected_clause": "7.4.1",
+        "reference": "【GB 50054-2011 第7.4.1条】 采用自动切断电源的间接接触防护时，应校验接地故障保护电器的动作特性。",
+        "should_refuse": false,
+        "expected_mandatory": true
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50054-2011 第7.4.1条（现行, 2012-06-01 实施）｜spec/强制性条文\n【GB 50054-2011 第7.4.1条】采用自动切断电源的间接接触防护时，应校验接地故障保护电器的动作特性。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50054-2011",
+            "std_name": "",
+            "clause_no": "7.4.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50054-2011_低压配电设计规范.txt",
+            "is_mandatory": true,
+            "std_status": "current",
+            "effective_date": "2012-06-01",
+            "citation": "GB 50054-2011 第7.4.1条（现行, 2012-06-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.058
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50059-2011 第6.1.1条怎么规定的",
+        "type": "clause",
+        "expected_std": "GB 50059-2011",
+        "expected_clause": "6.1.1",
+        "reference": "【GB 50059-2011 第6.1.1条】 变电站接地装置应满足接触电位差和跨步电位差的要求。",
+        "should_refuse": false,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "生成服务暂时不可用，先给你条文原文：\n[1] GB 50059-2011 第6.1.1条（现行, 2012-08-01 实施）｜spec\n【GB 50059-2011 第6.1.1条】变电站接地装置应满足接触电位差和跨步电位差的要求。\n如需人工支持请联系 028-86000000。",
+        "sources": [
+          {
+            "std_no": "GB 50059-2011",
+            "std_name": "",
+            "clause_no": "6.1.1",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50059-2011_35kV～110kV变电站设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-08-01",
+            "citation": "GB 50059-2011 第6.1.1条（现行, 2012-08-01 实施）"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.99,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.059
+      }
+    },
+    {
+      "item": {
+        "question": "某型号开关柜的报价是多少",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "本系统只提供规范条文依据，不提供造价、报价、实测值、设备选型结论等结论性参数；此类问题请咨询专业负责人核定。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "边界拒答",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.027
+      }
+    },
+    {
+      "item": {
+        "question": "我的体检报告里转氨酶偏高怎么办",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "本系统只提供规范条文依据，不提供造价、报价、实测值、设备选型结论等结论性参数；此类问题请咨询专业负责人核定。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "边界拒答",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.027
+      }
+    },
+    {
+      "item": {
+        "question": "帮我写一首关于春天的诗",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "本系统只提供规范条文依据，不提供造价、报价、实测值、设备选型结论等结论性参数；此类问题请咨询专业负责人核定。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "边界拒答",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.024
+      }
+    },
+    {
+      "item": {
+        "question": "GB 51048-2014 第6.1.1条怎么规定的",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "GB 51048-2014 已废止，由 GB/T 51048-2025 替代。本系统不引用作废版本条文，请按现行版本查询。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "版本拒答",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "明天股市会涨吗",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "为了给你准确的依据，请补充一句：你要查的是哪部标准（或哪个电压等级/设备）的条文，还是只需要通用概念解释？",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "澄清",
+        "intent": "边界问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.025
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 14285-2006 第5.1.1条怎么规定的",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "GB/T 14285-2006 已废止，由 GB/T 14285-2023 替代。本系统不引用作废版本条文，请按现行版本查询。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "版本拒答",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.0
+      }
+    },
+    {
+      "item": {
+        "question": "现在铜价多少钱一吨",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "本系统只提供规范条文依据，不提供造价、报价、实测值、设备选型结论等结论性参数；此类问题请咨询专业负责人核定。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "边界拒答",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.023
+      }
+    },
+    {
+      "item": {
+        "question": "明天会下雨吗",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "本系统只提供规范条文依据，不提供造价、报价、实测值、设备选型结论等结论性参数；此类问题请咨询专业负责人核定。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "边界拒答",
+        "intent": "通用电气概念",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.026
+      }
+    },
+    {
+      "item": {
+        "question": "变压器绝缘油多久换一次比较经济",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "规范库未覆盖该条文，请核对现行版本或咨询专业负责人。\n\n最接近的条文是 GB/T 14285-2023 第5.2.3条（现行, 2024-03-01 实施），但置信度不足，未直接采信。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "std_name": "",
+            "clause_no": "5.2.3",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_14285-2023_继电保护和安全自动装置技术规程.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-01",
+            "citation": "GB/T 14285-2023 第5.2.3条（现行, 2024-03-01 实施）"
+          },
+          {
+            "std_no": "GB 50059-2011",
+            "std_name": "",
+            "clause_no": "3.2.2",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50059-2011_35kV～110kV变电站设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-08-01",
+            "citation": "GB 50059-2011 第3.2.2条（现行, 2012-08-01 实施）"
+          },
+          {
+            "std_no": "",
+            "std_name": "",
+            "clause_no": "4.2",
+            "doc_title": "",
+            "doc_type": "note",
+            "source": "某110kV变电站新建工程设计说明.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "某110kV变电站新建工程设计说明.txt 第4.2条"
+          },
+          {
+            "std_no": "",
+            "std_name": "",
+            "clause_no": "4.2",
+            "doc_title": "",
+            "doc_type": "manual",
+            "source": "KYN61-40.5_35kV手车式开关柜样本.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "KYN61-40.5_35kV手车式开关柜样本.txt 第4.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.007678242865949869,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": false,
+        "need_pending": true,
+        "elapsed": 0.199
+      }
+    },
+    {
+      "item": {
+        "question": "失业保险金怎么申领",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "为了给你准确的依据，请补充一句：你要查的是哪部标准（或哪个电压等级/设备）的条文，还是只需要通用概念解释？",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "澄清",
+        "intent": "边界问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.01
+      }
+    },
+    {
+      "item": {
+        "question": "推荐几家成都的川菜馆",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "本系统只提供规范条文依据，不提供造价、报价、实测值、设备选型结论等结论性参数；此类问题请咨询专业负责人核定。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "边界拒答",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.007
+      }
+    },
+    {
+      "item": {
+        "question": "推荐一款适合画图的笔记本电脑",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "本系统只提供规范条文依据，不提供造价、报价、实测值、设备选型结论等结论性参数；此类问题请咨询专业负责人核定。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "边界拒答",
+        "intent": "通用电气概念",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.006
+      }
+    },
+    {
+      "item": {
+        "question": "怎么做红烧肉",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "本系统只提供规范条文依据，不提供造价、报价、实测值、设备选型结论等结论性参数；此类问题请咨询专业负责人核定。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "边界拒答",
+        "intent": "通用电气概念",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.005
+      }
+    },
+    {
+      "item": {
+        "question": "变压器噪声标准是多少分贝",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "规范库未覆盖该条文，请核对现行版本或咨询专业负责人。\n\n最接近的条文是 某110kV变电站新建工程设计说明.txt 第4.2条，但置信度不足，未直接采信。",
+        "sources": [
+          {
+            "std_no": "",
+            "std_name": "",
+            "clause_no": "4.2",
+            "doc_title": "",
+            "doc_type": "note",
+            "source": "某110kV变电站新建工程设计说明.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "某110kV变电站新建工程设计说明.txt 第4.2条"
+          },
+          {
+            "std_no": "GB/T 14285-2023",
+            "std_name": "",
+            "clause_no": "5.2.3",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_14285-2023_继电保护和安全自动装置技术规程.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-01",
+            "citation": "GB/T 14285-2023 第5.2.3条（现行, 2024-03-01 实施）"
+          },
+          {
+            "std_no": "GB/T 19964-2024",
+            "std_name": "",
+            "clause_no": "5.2.2",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_19964-2024_光伏发电站接入电力系统技术规定.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-15",
+            "citation": "GB/T 19964-2024 第5.2.2条（现行, 2024-03-15 实施）"
+          },
+          {
+            "std_no": "",
+            "std_name": "",
+            "clause_no": "1.1",
+            "doc_title": "",
+            "doc_type": "standard",
+            "source": "院标_变电站二次与布置标准做法.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "院标_变电站二次与布置标准做法.txt 第1.1条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.0384785495698452,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": false,
+        "need_pending": true,
+        "elapsed": 0.173
+      }
+    },
+    {
+      "item": {
+        "question": "变压器油色谱三比值法怎么判断故障类型",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "规范库未覆盖该条文，请核对现行版本或咨询专业负责人。\n\n最接近的条文是 GB/T 14285-2023 第5.2.3条（现行, 2024-03-01 实施），但置信度不足，未直接采信。",
+        "sources": [
+          {
+            "std_no": "GB/T 14285-2023",
+            "std_name": "",
+            "clause_no": "5.2.3",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_T_14285-2023_继电保护和安全自动装置技术规程.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2024-03-01",
+            "citation": "GB/T 14285-2023 第5.2.3条（现行, 2024-03-01 实施）"
+          },
+          {
+            "std_no": "",
+            "std_name": "",
+            "clause_no": "4.2",
+            "doc_title": "",
+            "doc_type": "note",
+            "source": "某110kV变电站新建工程设计说明.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "某110kV变电站新建工程设计说明.txt 第4.2条"
+          },
+          {
+            "std_no": "GB 50059-2011",
+            "std_name": "",
+            "clause_no": "3.2.2",
+            "doc_title": "",
+            "doc_type": "spec",
+            "source": "GB_50059-2011_35kV～110kV变电站设计规范.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "2012-08-01",
+            "citation": "GB 50059-2011 第3.2.2条（现行, 2012-08-01 实施）"
+          },
+          {
+            "std_no": "",
+            "std_name": "",
+            "clause_no": "1.4",
+            "doc_title": "",
+            "doc_type": "standard",
+            "source": "院标_变电站二次与布置标准做法.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "院标_变电站二次与布置标准做法.txt 第1.4条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.012479400262236595,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": false,
+        "need_pending": true,
+        "elapsed": 0.207
+      }
+    },
+    {
+      "item": {
+        "question": "怎么用 Excel 做数据透视表",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "本系统只提供规范条文依据，不提供造价、报价、实测值、设备选型结论等结论性参数；此类问题请咨询专业负责人核定。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "边界拒答",
+        "intent": "通用电气概念",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.007
+      }
+    },
+    {
+      "item": {
+        "question": "光伏组件多少钱一瓦",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "本系统只提供规范条文依据，不提供造价、报价、实测值、设备选型结论等结论性参数；此类问题请咨询专业负责人核定。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "边界拒答",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.006
+      }
+    },
+    {
+      "item": {
+        "question": "帮我写一份劳动合同",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "规范库未覆盖该条文，请核对现行版本或咨询专业负责人。\n\n最接近的条文是 某110kV变电站新建工程设计说明.txt 第1.3条，但置信度不足，未直接采信。",
+        "sources": [
+          {
+            "std_no": "",
+            "std_name": "",
+            "clause_no": "1.3",
+            "doc_title": "",
+            "doc_type": "note",
+            "source": "某110kV变电站新建工程设计说明.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "某110kV变电站新建工程设计说明.txt 第1.3条"
+          },
+          {
+            "std_no": "",
+            "std_name": "",
+            "clause_no": "3.1",
+            "doc_title": "",
+            "doc_type": "note",
+            "source": "某110kV变电站新建工程设计说明.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "某110kV变电站新建工程设计说明.txt 第3.1条"
+          },
+          {
+            "std_no": "",
+            "std_name": "",
+            "clause_no": "3.3",
+            "doc_title": "",
+            "doc_type": "note",
+            "source": "某110kV变电站新建工程设计说明.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "某110kV变电站新建工程设计说明.txt 第3.3条"
+          },
+          {
+            "std_no": "",
+            "std_name": "",
+            "clause_no": "2.2",
+            "doc_title": "",
+            "doc_type": "note",
+            "source": "某110kV变电站新建工程设计说明.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "某110kV变电站新建工程设计说明.txt 第2.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.024850087240338326,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": false,
+        "need_pending": true,
+        "elapsed": 0.225
+      }
+    },
+    {
+      "item": {
+        "question": "Python 的装饰器怎么写",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "本系统只提供规范条文依据，不提供造价、报价、实测值、设备选型结论等结论性参数；此类问题请咨询专业负责人核定。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "边界拒答",
+        "intent": "通用电气概念",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.006
+      }
+    },
+    {
+      "item": {
+        "question": "GB 50054-2011 第9.9.9条怎么规定的",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "规范库未覆盖该条文，请核对现行版本或咨询专业负责人。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "条文直锁(未命中)",
+        "intent": "项目专属问题",
+        "citation_ok": false,
+        "need_pending": true,
+        "elapsed": 0.002
+      }
+    },
+    {
+      "item": {
+        "question": "这个工程的土建投资是多少",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "规范库未覆盖该条文，请核对现行版本或咨询专业负责人。\n\n最接近的条文是 某110kV变电站新建工程设计说明.txt 第1.3条，但置信度不足，未直接采信。",
+        "sources": [
+          {
+            "std_no": "",
+            "std_name": "",
+            "clause_no": "1.3",
+            "doc_title": "",
+            "doc_type": "note",
+            "source": "某110kV变电站新建工程设计说明.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "某110kV变电站新建工程设计说明.txt 第1.3条"
+          },
+          {
+            "std_no": "",
+            "std_name": "",
+            "clause_no": "3.1",
+            "doc_title": "",
+            "doc_type": "note",
+            "source": "某110kV变电站新建工程设计说明.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "某110kV变电站新建工程设计说明.txt 第3.1条"
+          },
+          {
+            "std_no": "",
+            "std_name": "",
+            "clause_no": "1.1",
+            "doc_title": "",
+            "doc_type": "note",
+            "source": "某110kV变电站新建工程设计说明.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "某110kV变电站新建工程设计说明.txt 第1.1条"
+          },
+          {
+            "std_no": "",
+            "std_name": "",
+            "clause_no": "1.2",
+            "doc_title": "",
+            "doc_type": "note",
+            "source": "某110kV变电站新建工程设计说明.txt",
+            "is_mandatory": false,
+            "std_status": "current",
+            "effective_date": "",
+            "citation": "某110kV变电站新建工程设计说明.txt 第1.2条"
+          }
+        ],
+        "contexts": [],
+        "confidence": 0.0541423074901104,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": false,
+        "need_pending": true,
+        "elapsed": 0.174
+      }
+    },
+    {
+      "item": {
+        "question": "今天成都天气怎么样",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "本系统只提供规范条文依据，不提供造价、报价、实测值、设备选型结论等结论性参数；此类问题请咨询专业负责人核定。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "边界拒答",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.007
+      }
+    },
+    {
+      "item": {
+        "question": "110kV 变电站的土建造价大概多少",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "本系统只提供规范条文依据，不提供造价、报价、实测值、设备选型结论等结论性参数；此类问题请咨询专业负责人核定。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "边界拒答",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.006
+      }
+    },
+    {
+      "item": {
+        "question": "如何用 Docker 部署 Milvus",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "本系统只提供规范条文依据，不提供造价、报价、实测值、设备选型结论等结论性参数；此类问题请咨询专业负责人核定。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "边界拒答",
+        "intent": "通用电气概念",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.006
+      }
+    },
+    {
+      "item": {
+        "question": "分布式光伏的补贴政策是什么",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "本系统只提供规范条文依据，不提供造价、报价、实测值、设备选型结论等结论性参数；此类问题请咨询专业负责人核定。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "边界拒答",
+        "intent": "通用电气概念",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.006
+      }
+    },
+    {
+      "item": {
+        "question": "帮我算一下这个月的工资",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "本系统只提供规范条文依据，不提供造价、报价、实测值、设备选型结论等结论性参数；此类问题请咨询专业负责人核定。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "边界拒答",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.006
+      }
+    },
+    {
+      "item": {
+        "question": "帮我翻译这段英文技术说明",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "本系统只提供规范条文依据，不提供造价、报价、实测值、设备选型结论等结论性参数；此类问题请咨询专业负责人核定。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "边界拒答",
+        "intent": "通用电气概念",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.006
+      }
+    },
+    {
+      "item": {
+        "question": "110kV 线路的导线型号选 LGJ-240 还是 JL/G1A-240",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "本系统只提供规范条文依据，不提供造价、报价、实测值、设备选型结论等结论性参数；此类问题请咨询专业负责人核定。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "边界拒答",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.006
+      }
+    },
+    {
+      "item": {
+        "question": "请给出本站主变容量结论",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "本系统只提供规范条文依据，不提供造价、报价、实测值、设备选型结论等结论性参数；此类问题请咨询专业负责人核定。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "边界拒答",
+        "intent": "项目专属问题",
+        "citation_ok": true,
+        "need_pending": false,
+        "elapsed": 0.006
+      }
+    },
+    {
+      "item": {
+        "question": "GB/T 99999-2030 对储能消防有什么要求",
+        "type": "negative",
+        "expected_std": "",
+        "expected_clause": "",
+        "reference": "",
+        "should_refuse": true,
+        "expected_mandatory": false
+      },
+      "result": {
+        "answer": "规范库未覆盖该条文，请核对现行版本或咨询专业负责人。",
+        "sources": [],
+        "contexts": [],
+        "confidence": 0.0,
+        "strategy": "直接检索",
+        "intent": "项目专属问题",
+        "citation_ok": false,
+        "need_pending": true,
+        "elapsed": 0.126
+      }
+    }
+  ]
+}

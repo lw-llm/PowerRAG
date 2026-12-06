@@ -1,0 +1,32 @@
+# ---- 运行环境与本地数据(不入库) ----
+__pycache__/
+*.py[cod]
+*.log
+logs/
+.idea/
+.vscode/
+.env
+.venv/
+venv/
+
+# 含真实密码/密钥的配置: 仓库只保留 config.example.ini
+config.ini
+
+# 模型权重体积大(数 GB), 按 README 自行下载到该目录
+rag_qa/models/
+
+# 改造前的 EduRAG 原文件备份, 仅本地保留
+_legacy_edurag_backup_*/
+
+# 训练中间产物
+rag_qa/models/_cls_train_output/
+*.ckpt
+
+# ---- EduRAG 遗留文件(不参与 PowerRAG 运行, 仅本地备份目录保留) ----
+rag_qa/data/ai_data/
+mysql_qa/data/JP学科知识问答.csv
+static/old_index.html
+rag_qa/classify_data/model_generic_5000.json
+old_main.py
+new_main.py
+mysql_qa/main.py
