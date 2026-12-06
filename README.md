@@ -98,8 +98,11 @@ pip install -r requirements.txt
 docker start milvus-etcd milvus-minio milvus-redis milvus-standalone
 
 # 3. 配置
-#    首次: copy config.example.ini config.ini, 再填 MySQL/Redis 密码与 DashScope Key
-#    config.ini 已被 .gitignore 排除, 不会上传;  [llm] Key 无效时生成走“返回条文原文”降级
+#    首次: copy config.example.ini config.ini, 再填 MySQL/Redis 密码与模型 Key
+#    [llm] 默认 qwen4-max; qwen-plus 需百炼 Plus 套餐, 套餐到期后会不可用
+#    备选: deepseek-v4.1-flash / glm-5.4 / kimi-k3.1-pro; enable_thinking=false 可降延迟
+#    Key 优先级: POWERRAG_DASHSCOPE_API_KEY > config.ini > DASHSCOPE_API_KEY
+#    config.ini 已被 .gitignore 排除, 不会上传; 模型不可用时生成降级为“返回条文原文”
 
 # 4. 建表 + 导入 FAQ（幂等）
 python -c "from mysql_qa.db.mysql_client import MySQLClient; c=MySQLClient(); c.ensure_tables(); c.import_faq_csv('mysql_qa/data/power_faq.csv', replace=True)"
@@ -177,12 +180,12 @@ python evaluation/run_eval.py --ragas        # 追加 RAGAS（需有效裁判 LL
 | 单位合规率 | 1.0 | 规则检查无裸数字 |
 | 拒答正确率 | 1.0 | 负样本 30 条全部拒答，正样本正常作答 |
 
-> 这组数字衡量的是“链路是否按规则工作”（评测条文样本由同一份语料生成），**不是**真实规范全文上的泛化准确率；RAGAS 四指标因当前 DashScope Key 无效未跑，换有效 Key 后执行 `python evaluation/run_eval.py --ragas` 即可补齐。
+> 这组数字衡量的是“链路是否按规则工作”（评测条文样本由同一份语料生成），**不是**真实规范全文上的泛化准确率；RAGAS 四指标未纳入本次默认评测（需额外裁判 LLM 调用与配额），可选执行 `python evaluation/run_eval.py --ragas` 补齐。
 
 ## 8. 已知边界
 
 - 演示语料只覆盖 5 部现行规范 + 3 部作废版的部分条文，正式使用需替换为完整标准原文；
-- LLM 依赖 DashScope（`config.ini [llm]`），Key 无效时条文问答降级为“返回条文原文”，概念问答不可用；
+- LLM 依赖 DashScope（`config.ini [llm]`，默认 `qwen4-max`）；未配置 Key 或模型不可用时，条文问答降级为“返回条文原文”，概念问答不可用；
 - 意图分类模型为冷启动样本（300 条）微调，线上应回流真实问题增量训练；
 - PDF/扫描件走 OCR 加载器，表格结构还原能力有限，复杂跨页表建议人工校对后入库。
 

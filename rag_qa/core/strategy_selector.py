@@ -69,6 +69,8 @@ class StrategySelector:
                     {'role': 'user', 'content': prompt},
                 ],
                 temperature=0.1,
+                max_tokens=32,
+                extra_body={'enable_thinking': config.LLM_ENABLE_THINKING},
                 timeout=15,
             )
             return completion.choices[0].message.content if completion else STRATEGY_DIRECT

@@ -72,12 +72,21 @@ class Config:
             'MILVUS_COLLECTION_NAME', self.config.get('milvus', 'collection_name', fallback='powerrag_spec_v1'))
 
         # 7. LLM 配置
-        self.LLM_MODEL = self.config.get('llm', 'model', fallback='qwen-plus')
-        self.DASHSCOPE_API_KEY = os.getenv(
-            'DASHSCOPE_API_KEY',
-            self.config.get('llm', 'dashscope_api_key', fallback='记得改成你的密钥'))
+        # 优先级: POWERRAG_DASHSCOPE_API_KEY(部署覆盖) > config.ini > DASHSCOPE_API_KEY(兼容旧用法).
+        # 本机/容器常残留一个旧 Key, 直接读环境变量会把它当成新 Key, 导致 401.
+        self.LLM_MODEL = self.config.get('llm', 'model', fallback='qwen4-max')
+        config_key = self.config.get('llm', 'dashscope_api_key', fallback='').strip()
+        if config_key.startswith('sk-your'):
+            config_key = ''
+        self.DASHSCOPE_API_KEY = (
+            os.getenv('POWERRAG_DASHSCOPE_API_KEY')
+            or config_key
+            or os.getenv('DASHSCOPE_API_KEY', '记得改成你的密钥'))
         self.DASHSCOPE_BASE_URL = self.config.get(
             'llm', 'dashscope_base_url', fallback='https://dashscope.aliyuncs.com/compatible-mode/v1')
+        # qwen4-max 等混合思考模型默认先思考; 法规问答关闭可明显降延迟
+        self.LLM_ENABLE_THINKING = self.config.getboolean('llm', 'enable_thinking', fallback=False)
+        self.LLM_MAX_TOKENS = self.config.getint('llm', 'max_tokens', fallback=1024)
 
         # 8. 检索参数
         self.RETRIEVAL_K = self.config.getint('retrieval', 'retrieval_k', fallback=8)

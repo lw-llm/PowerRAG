@@ -128,6 +128,8 @@ class PowerQASystem:
                 {'role': 'user', 'content': prompt},
             ],
             temperature=0.1,
+            max_tokens=self.config.LLM_MAX_TOKENS,
+            extra_body={'enable_thinking': self.config.LLM_ENABLE_THINKING},
             stream=True,
         )
         for chunk in completion:
