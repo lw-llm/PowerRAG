@@ -74,15 +74,11 @@ class OCRPDFLoader(BaseLoader):
                             or (bbox[3] - bbox[1]) / (page.rect.height) < PDF_OCR_THRESHOLD[1]):
                         continue
                     pix = fitz.Pixmap(doc, xref)
-                    # print(f'page.rotation-->{page.rotation}')
+                    # 扫描件/灰度页可能是单通道，CMYK/透明图可能是 4 通道；
+                    # RapidOCR 和 OpenCV 统一按 BGR 三通道处理。
+                    img_array = self._pix_to_bgr(pix)
                     if int(page.rotation) != 0:  # 如果Page有旋转角度，则旋转图片
-                        img_array = np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.width, -1)
-                        tmp_img = Image.fromarray(img_array)
-                        ori_img = cv2.cvtColor(np.array(tmp_img), cv2.COLOR_RGB2BGR)
-                        rot_img = self.rotate_img(img=ori_img, angle=360 - page.rotation)
-                        img_array = cv2.cvtColor(rot_img, cv2.COLOR_RGB2BGR)
-                    else:
-                        img_array = np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.width, -1)
+                        img_array = self.rotate_img(img=img_array, angle=360 - page.rotation)
 
                     # result：包含了图像中检测到的所有文本框的位置、文本内容和置信度信息。
                     # _：它是一个包含了时间数据的列表，可以用于优化模型运行速度。
@@ -93,6 +89,30 @@ class OCRPDFLoader(BaseLoader):
             # 更新进度
             b_unit.update(1)
         return resp
+
+    @staticmethod
+    def _pix_to_bgr(pix):
+        """把 PyMuPDF Pixmap 统一转成 OpenCV 的 BGR 三通道数组。
+
+        重点兼容扫描件常见的单通道灰度图：samples reshape 后是
+        (h, w, 1)，PIL 和部分 OCR 后端不能直接接受，必须先压成 (h, w)。
+        """
+        if pix.n == 1:
+            arr = np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.width)
+            return cv2.cvtColor(arr, cv2.COLOR_GRAY2BGR)
+
+        if pix.n == 3 and not pix.alpha:
+            arr = np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.width, 3)
+            # PyMuPDF 的 RGB samples 按 RGB 排列，OpenCV/RapidOCR 需要 BGR。
+            return cv2.cvtColor(arr, cv2.COLOR_RGB2BGR)
+
+        # CMYK、RGBA、灰度+Alpha 等交给 PyMuPDF 先转 RGB，再取三通道。
+        rgb = fitz.Pixmap(fitz.csRGB, pix)
+        if rgb.n == 1:
+            arr = np.frombuffer(rgb.samples, dtype=np.uint8).reshape(rgb.height, rgb.width)
+            return cv2.cvtColor(arr, cv2.COLOR_GRAY2BGR)
+        arr = np.frombuffer(rgb.samples, dtype=np.uint8).reshape(rgb.height, rgb.width, rgb.n)
+        return cv2.cvtColor(arr[:, :, :3], cv2.COLOR_RGB2BGR)
 
     def rotate_img(self, img, angle):
         '''
