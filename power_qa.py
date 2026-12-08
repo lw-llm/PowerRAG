@@ -166,9 +166,10 @@ class PowerQASystem:
         return {k: end_event.get(k) for k in keys}
 
     # todo 4. 流式问答(主入口)
-    def stream(self, query, doc_type=None, session_id=None, use_cache=True):
+    def stream(self, query, doc_type=None, session_id=None, use_cache=True, persist=True):
         """
         产出事件流, 与 RAGSystem.stream_answer 的事件格式一致.
+        :param persist: 是否落库会话历史与补录待办; 离线评测必须传 False.
         """
         new_trace_id()
         start = time.time()
@@ -215,7 +216,8 @@ class PowerQASystem:
                 yield {'type': 'meta', 'intent': '项目专属问题', 'strategy': 'FAQ 精确匹配',
                        'locked': False, 'source': 'faq'}
                 yield {'type': 'token', 'content': answer}
-                self._persist(session_id, query, end_event)
+                if persist:
+                    self._persist(session_id, query, end_event)
                 if use_cache and self.redis_client is not None:
                     self.redis_client.set_answer(query, self._cache_payload(end_event), doc_type or '')
                 yield end_event
@@ -228,9 +230,10 @@ class PowerQASystem:
             yield {'type': 'token', 'content': answer}
             end_event = {'type': 'end', 'answer': answer, 'citations': [], 'sources': [],
                          'confidence': 0.0, 'intent': '', 'strategy': '降级',
-                         'need_pending': True, 'citation_ok': False, 'appended': '',
+                         'need_pending': False, 'citation_ok': False, 'appended': '',
                          'elapsed': round(time.time() - start, 3)}
-            self._persist(session_id, query, end_event)
+            if persist:
+                self._persist(session_id, query, end_event)
             yield end_event
             return
 
@@ -241,16 +244,18 @@ class PowerQASystem:
             yield event
 
         if end_event:
-            self._persist(session_id, query, end_event)
+            if persist:
+                self._persist(session_id, query, end_event)
             if use_cache and self.redis_client is not None and not history and end_event.get('citation_ok'):
                 self.redis_client.set_answer(query, self._cache_payload(end_event), doc_type or '')
 
-    def answer(self, query, doc_type=None, session_id=None, use_cache=True):
-        """非流式封装, 返回完整结果."""
+    def answer(self, query, doc_type=None, session_id=None, use_cache=True, persist=True):
+        """非流式封装, 返回完整结果. 离线评测传 persist=False, 不写会话与补录."""
         result = {'answer': '', 'citations': [], 'sources': [], 'confidence': 0.0,
                   'intent': '', 'strategy': '', 'need_pending': False, 'citation_ok': False,
                   'appended': '', 'elapsed': 0.0}
-        for event in self.stream(query, doc_type=doc_type, session_id=session_id, use_cache=use_cache):
+        for event in self.stream(query, doc_type=doc_type, session_id=session_id,
+                                 use_cache=use_cache, persist=persist):
             if event['type'] == 'end':
                 result.update(event)
         result.pop('type', None)

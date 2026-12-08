@@ -105,7 +105,8 @@ def run(items):
     rows = []
     start = time.time()
     for index, item in enumerate(items, 1):
-        result = qa.answer(item['question'], use_cache=False)
+        # 评测只读: 不能把负样本/缺口样本写进生产会话与补录表
+        result = qa.answer(item['question'], use_cache=False, persist=False)
         rows.append({'item': item, 'result': {
             'answer': result.get('answer', ''),
             'sources': result.get('sources', []),

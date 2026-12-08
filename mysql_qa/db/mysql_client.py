@@ -208,10 +208,20 @@ class MySQLClient:
 
     # todo 4. 补录待办与反馈
     def add_pending_clause(self, question, reason=''):
+        question = (question or '').strip()
+        if not question:
+            return False
+        # 同一个问题只保留一条待处理记录, 避免评测/重试把补录表刷爆
+        self.cursor.execute(
+            """SELECT id FROM power_pending_clause
+               WHERE question=%s AND status='pending' LIMIT 1""", (question,))
+        if self.cursor.fetchone():
+            return False
         self.cursor.execute(
             'INSERT INTO power_pending_clause (question, reason, created_at) VALUES (%s,%s,NOW())',
             (question, reason[:200]))
         self.connection.commit()
+        return True
 
     def list_pending_clause(self, limit=50):
         self.cursor.execute(
