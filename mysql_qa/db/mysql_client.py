@@ -8,6 +8,8 @@
 
 import os
 import sys
+import threading
+from functools import wraps
 
 import pandas as pd
 import pymysql
@@ -19,10 +21,21 @@ if _PROJECT_ROOT not in sys.path:
 from base import Config, logger
 
 
+def _with_reconnect(method):
+    """串行化连接访问; 连接被 MySQL 空闲超时断开时自动重连."""
+    @wraps(method)
+    def wrapper(self, *args, **kwargs):
+        with self._lock:
+            self._ensure_connection()
+            return method(self, *args, **kwargs)
+    return wrapper
+
+
 class MySQLClient:
     def __init__(self):
         self.logger = logger
         self.config = Config()
+        self._lock = threading.RLock()
         self.connection = self._connect()
         self.cursor = self.connection.cursor()
 
@@ -34,6 +47,8 @@ class MySQLClient:
             password=self.config.MYSQL_PASSWORD,
             charset='utf8mb4',
             autocommit=False,
+            # 本机 MySQL 默认 wait_timeout 只有 120s, 应用空闲两分钟就会断线
+            init_command='SET SESSION wait_timeout=28800, interactive_timeout=28800',
         )
         try:
             conn = pymysql.connect(database=self.config.MYSQL_DATABASE, **common)
@@ -53,7 +68,17 @@ class MySQLClient:
             conn.close()
             return pymysql.connect(database=self.config.MYSQL_DATABASE, **common)
 
+    def _ensure_connection(self):
+        """连接失效时重建; 正常时只做一次轻量 ping."""
+        try:
+            self.connection.ping(reconnect=True)
+        except Exception as e:
+            self.logger.warning(f'MySQL 连接失效, 正在重连: {e}')
+            self.connection = self._connect()
+        self.cursor = self.connection.cursor()
+
     # todo 1. 建表
+    @_with_reconnect
     def ensure_tables(self):
         statements = [
             """
@@ -110,6 +135,7 @@ class MySQLClient:
         self.logger.info('PowerRAG 数据表初始化完成')
 
     # todo 2. FAQ
+    @_with_reconnect
     def fetch_faq_rows(self, doc_type=None):
         """取 FAQ 全量(可按资料类型过滤), 供 BM25L 建索引."""
         sql = ('SELECT question, answer, doc_type, std_no, clause_no, version FROM power_faq')
@@ -125,12 +151,14 @@ class MySQLClient:
             for r in rows
         ]
 
+    @_with_reconnect
     def fetch_answer(self, question):
         """按问题精确取答案(兼容旧调用)."""
         self.cursor.execute('SELECT answer FROM power_faq WHERE question=%s LIMIT 1', (question,))
         row = self.cursor.fetchone()
         return row[0] if row else None
 
+    @_with_reconnect
     def insert_faq(self, question, answer, doc_type='spec', std_no='', clause_no='', version=''):
         self.cursor.execute(
             """INSERT INTO power_faq (doc_type, question, answer, std_no, clause_no, version, updated_at)
@@ -138,6 +166,7 @@ class MySQLClient:
             (doc_type, question[:1000], answer, std_no, clause_no, version))
         self.connection.commit()
 
+    @_with_reconnect
     def import_faq_csv(self, csv_path, replace=False):
         """从 CSV 导入 FAQ, 列名: 资料类型,问题,答案,标准号,条文号,版本."""
         df = pd.read_csv(csv_path)
@@ -162,6 +191,7 @@ class MySQLClient:
         self.logger.info(f'FAQ 导入完成: {count} 条')
         return count
 
+    @_with_reconnect
     def list_faq(self, limit=50, offset=0):
         self.cursor.execute(
             """SELECT id, doc_type, question, answer, std_no, clause_no, version
@@ -173,6 +203,7 @@ class MySQLClient:
         ]
 
     # todo 3. 会话历史
+    @_with_reconnect
     def fetch_recent_history(self, session_id, limit=5):
         self.cursor.execute(
             """SELECT question, answer, citations FROM power_conversation
@@ -183,6 +214,7 @@ class MySQLClient:
             for r in reversed(rows)
         ]
 
+    @_with_reconnect
     def append_conversation(self, session_id, question, answer, citations='',
                             strategy='', confidence=None):
         self.cursor.execute(
@@ -201,12 +233,14 @@ class MySQLClient:
                )""", (session_id, session_id))
         self.connection.commit()
 
+    @_with_reconnect
     def clear_history(self, session_id):
         self.cursor.execute('DELETE FROM power_conversation WHERE session_id=%s', (session_id,))
         self.connection.commit()
         return True
 
     # todo 4. 补录待办与反馈
+    @_with_reconnect
     def add_pending_clause(self, question, reason=''):
         question = (question or '').strip()
         if not question:
@@ -223,6 +257,7 @@ class MySQLClient:
         self.connection.commit()
         return True
 
+    @_with_reconnect
     def list_pending_clause(self, limit=50):
         self.cursor.execute(
             """SELECT id, question, reason, status, created_at FROM power_pending_clause
@@ -233,6 +268,7 @@ class MySQLClient:
             for r in self.cursor.fetchall()
         ]
 
+    @_with_reconnect
     def add_feedback(self, session_id, question, answer, reason=''):
         self.cursor.execute(
             """INSERT INTO power_feedback (session_id, question, answer, reason, created_at)
