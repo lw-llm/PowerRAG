@@ -22,7 +22,7 @@ from rag_qa.core.prompts import RAGPrompts
 from rag_qa.core.query_classifier import (LABEL_AMBIGUOUS, LABEL_GENERAL, LABEL_PROJECT,
                                           QueryClassifier)
 from rag_qa.core.standards import (CLAUSE_NO_PATTERN, STD_NO_PATTERN, describe_version,
-                                   get_standard, is_mandatory_clause, normalize_std_no)
+                                   find_standard, get_standard, is_mandatory_clause, normalize_std_no)
 from rag_qa.core.strategy_selector import (STRATEGY_BACKTRACK, STRATEGY_DIRECT, STRATEGY_HYDE,
                                            STRATEGY_SUBQUERY, StrategySelector)
 
@@ -40,6 +40,7 @@ OUT_OF_SCOPE_PATTERN = re.compile(
     r'天气|下雨|气温|股票|股市|股价|大盘|涨停|跌停|涨吗|跌吗|基金|铜价|金价|'
     r'失业|社保|公积金|劳动合同|租房|简历|面试|投资|'
     r'体检|挂号|医院|转氨酶|写一首|写诗|作诗|翻译')
+MANDATORY_QUERY_PATTERN = re.compile(r'强条|强制性条文|强制条文|强制性标准')
 
 
 class RAGSystem:
@@ -239,7 +240,7 @@ class RAGSystem:
                'mode': decision['mode'], 'strategy': '', 'locked': False}
 
         # 前置校验 1: 点名了作废标准 -> 不引用旧条文, 明确告知替代关系
-        std_hint, _ = self._parse_clause_lock(query)
+        std_hint, clause_hint = self._parse_clause_lock(query)
         if std_hint:
             info = get_standard(std_hint)
             if info and info.get('status') == 'superseded':
@@ -251,6 +252,53 @@ class RAGSystem:
                        'need_pending': False, 'citation_ok': True,
                        'elapsed': round(time.time() - start, 3)}
                 return
+
+        # 前置校验 1.1: 问“这本规范有哪些强条”时, 直接查标准登记表, 不依赖 OCR 分块
+        if MANDATORY_QUERY_PATTERN.search(query) and not clause_hint:
+            target_std = std_hint or find_standard(query)
+            if not target_std:
+                text = '请补充标准号或标准名称（例如“GB 50054-2011”），我再查它的强制性条文。'
+                yield {'type': 'token', 'content': text}
+                yield {'type': 'end', 'answer': text, 'appended': '', 'citations': [], 'sources': [],
+                       'confidence': 0.0, 'intent': intent, 'strategy': '澄清',
+                       'need_pending': False, 'citation_ok': True,
+                       'elapsed': round(time.time() - start, 3)}
+                return
+            info = get_standard(target_std)
+            if info and info.get('status') == 'superseded':
+                text = (f'{target_std} 已废止，由 {info.get("superseded_by")} 替代，'
+                        f'不引用旧版强制性条文，请按现行版本查询。')
+                yield {'type': 'token', 'content': text}
+                yield {'type': 'end', 'answer': text, 'appended': '', 'citations': [], 'sources': [],
+                       'confidence': 0.0, 'intent': intent, 'strategy': '版本拒答',
+                       'need_pending': False, 'citation_ok': True,
+                       'elapsed': round(time.time() - start, 3)}
+                return
+            clauses = (info or {}).get('mandatory_clauses', [])
+            if clauses:
+                clause_text = '、'.join(f'第{c}条' for c in clauses)
+                text = (f'{target_std} 共有 {len(clauses)} 条强制性条文：{clause_text}，'
+                        f'必须严格执行。')
+            else:
+                text = f'{target_std} 登记表中未记录强制性条文，请以住建部公告原文为准。'
+            source = {
+                'std_no': target_std,
+                'std_name': (info or {}).get('name', ''),
+                'clause_no': '',
+                'doc_title': '住房和城乡建设部公告',
+                'doc_type': 'spec',
+                'source': '标准登记表（公告）',
+                'is_mandatory': bool(clauses),
+                'std_status': (info or {}).get('status', ''),
+                'effective_date': (info or {}).get('effective_date', ''),
+                'citation': f'{target_std} 公告',
+            }
+            yield {'type': 'token', 'content': text}
+            yield {'type': 'end', 'answer': text, 'appended': '', 'citations': [],
+                   'sources': [source], 'confidence': 1.0, 'intent': intent,
+                   'strategy': '标准登记表', 'need_pending': False, 'citation_ok': True,
+                   'elapsed': round(time.time() - start, 3)}
+            return
 
         # 前置校验 2: 造价/报价/实测值/选型结论等超出系统边界, 不检索也不硬答
         if OUT_OF_SCOPE_PATTERN.search(query):

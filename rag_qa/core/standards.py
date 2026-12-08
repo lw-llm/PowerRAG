@@ -162,6 +162,19 @@ def parse_std_no_from_text(text):
     return normalize_std_no(m.group(0)) if m else ""
 
 
+def find_standard(text):
+    """从问题里识别标准: 优先标准号, 其次登记表中的标准名称."""
+    if not text:
+        return ""
+    std_no = parse_std_no_from_text(text)
+    if std_no and get_standard(std_no):
+        return std_no
+    for key, info in STANDARDS.items():
+        if key in text or (info.get('name') and info['name'] in text):
+            return key
+    return ""
+
+
 def describe_version(std_no):
     """给回答用的版本说明, 例如 '现行, 2012-06-01 实施'."""
     info = get_standard(std_no)
