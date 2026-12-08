@@ -1,5 +1,5 @@
 # 该文件用于帮助 rag_qa 这个 Python 包管理内部模块, 方便其它包调用.
-# PowerRAG 之后, RAG 主链路只保留 core/rag_system.py 一份实现, new_rag_system.py 仅作兼容别名.
+# PowerRAG 之后, RAG 主链路只保留 core/rag_system.py 一份实现.
 
 import os
 import sys
