@@ -214,9 +214,11 @@ def process_all_data(data_root=None):
 
 
 if __name__ == '__main__':
-    chunks, stats = process_all_data()
-    print('各资料类型子块数:', stats)
-    print('子块总数:', len(chunks))
-    if chunks:
-        print('示例元数据:', chunks[0].metadata)
-        print('示例内容:', chunks[0].page_content[:200])
+    # chunks, stats = process_all_data()
+    # print('各资料类型子块数:', stats)
+    # print('子块总数:', len(chunks))
+    # if chunks:
+    #     print('示例元数据:', chunks[0].metadata)
+    #     print('示例内容:', chunks[0].page_content[:200])
+    chunks = process_file('../data/power_data/spec/GB T 51048-2025 电化学储能电站设计标准.pdf')
+    print(chunks[0].metadata)
