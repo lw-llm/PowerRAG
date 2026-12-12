@@ -20,7 +20,8 @@ from langchain_community.document_loaders.markdown import UnstructuredMarkdownLo
 from base.config import Config
 from base.logger import logger
 from rag_qa.core.clause_splitter import split_document
-from rag_qa.core.standards import normalize_std_no, parse_std_no_from_text
+from rag_qa.core.standards import (extract_mandatory_clauses, get_standard,
+                                   normalize_std_no, parse_std_no_from_text)
 from rag_qa.edu_document_loaders import OCRPDFLoader, OCRDOCLoader, OCRPPTLoader, OCRIMGLoader
 
 conf = Config()
@@ -66,6 +67,34 @@ def _detect_doc_title(file_path, std_no):
     return ' '.join(stem.split()) or os.path.basename(file_path)
 
 
+def _check_mandatory_clauses(std_no, text, source):
+    """入库时从公告页抽强条清单, 与 standards.py 登记表比对, 只提醒不自动改表.
+
+    强条以住建部公告为准: 抽取结果可能因 OCR 缺漏而不完整,
+    因此差异一律打日志请人工核对, 不直接写入登记表.
+    """
+    if not std_no:
+        return
+    found = extract_mandatory_clauses(text)
+    if not found:
+        return  # 未识别到公告声明(无强条的标准或公告页缺失), 不打扰
+    info = get_standard(std_no)
+    registered = set((info or {}).get('mandatory_clauses', []))
+    found_set = set(found)
+    missing = sorted(found_set - registered)
+    extra = sorted(registered - found_set)
+    if missing:
+        logger.warning(
+            f'{source}: 公告页提取到强条 {sorted(found_set)}, '
+            f'登记表缺少 {missing}, 请核对公告原文后补入 standards.py 的 mandatory_clauses')
+    elif extra:
+        logger.info(
+            f'{source}: 登记表强条比公告提取多 {extra}'
+            f'(OCR 可能未读全公告页), 请以公告原文人工核对')
+    else:
+        logger.info(f'{source}: 强条清单与公告一致({len(found_set)} 条)')
+
+
 def _load_file(file_path):
     """按扩展名装载单个文件, 返回纯文本(多页则拼接)."""
     ext = os.path.splitext(file_path)[1].lower()
@@ -105,6 +134,7 @@ def load_documents_from_directory(directory_path, doc_type='spec'):
                     logger.warning(f'文件解析为空, 跳过: {file_path}')
                     continue
                 std_no = normalize_std_no(_detect_std_no(file_path, text))
+                _check_mandatory_clauses(std_no, text, os.path.basename(file_path))
                 documents.append({
                     'text': text,
                     'meta': {
@@ -154,6 +184,7 @@ def process_file(file_path, doc_type='spec', child_chunk_size=None):
         raise ValueError(f'不支持的文件类型: {ext}')
     text = _load_file(file_path)
     std_no = normalize_std_no(_detect_std_no(file_path, text))
+    _check_mandatory_clauses(std_no, text, os.path.basename(file_path))
     meta = {
         'std_no': std_no,
         'doc_type': doc_type,

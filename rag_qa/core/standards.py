@@ -175,6 +175,22 @@ def find_standard(text):
     return ""
 
 
+# 公告页强条声明: "其中，第3.1.4、3.1.7、…条为强制性条文，必须严格执行"
+# OCR 可能把公告页的行序打乱, 编号清单会被拆成多段; 每段独立抽取后合并去重.
+MANDATORY_ANNOUNCE_RE = re.compile(
+    r'((?:第\s*)?\d+\.\d+(?:\.\d+)*(?:[、，,和及\s]+\d+\.\d+(?:\.\d+)*)*)\s*条为强制性条文')
+
+
+def extract_mandatory_clauses(text):
+    """从公告页文本抽取强条编号清单(可能因 OCR 缺漏而不完整, 只作比对提示, 不自动生效)."""
+    clauses = []
+    for m in MANDATORY_ANNOUNCE_RE.finditer(text or ''):
+        for no in re.findall(r'\d+\.\d+(?:\.\d+)*', m.group(1)):
+            if no not in clauses:
+                clauses.append(no)
+    return clauses
+
+
 def describe_version(std_no):
     """给回答用的版本说明, 例如 '现行, 2012-06-01 实施'."""
     info = get_standard(std_no)
